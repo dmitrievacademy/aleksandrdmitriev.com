@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aleksandr Dmitriev</title>
+<meta name="description" content="Aleksandr Jurjewicz Dmitriev: dyrygent, pianista i pedagog ze szkoły petersburskiej, w Paryżu od 2016 roku. Kariera, balety Tuomasa Kantelinena, prasa i Dmitriev Academy.">
+<link rel="canonical" href="https://aleksandrdmitriev.com/">
+<meta property="og:title" content="Aleksandr Dmitriev">
+<meta property="og:description" content="Dyrygent, pianista i pedagog ze szkoły petersburskiej. Dmitriev Academy: książki, kursy i konsultacje online.">
+<meta property="og:url" content="https://aleksandrdmitriev.com/">
+<meta property="og:image" content="https://aleksandrdmitriev.com/img/portrait.jpg">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion, hushed and formal: a conductor's personal site with an academy launch
+   IDEA   an engraved Petersburg score title page: staff lines, gilded spires, white-night sky
+   PICTURE the conductor's 4/4 beat drawn in gold over a stave, Petersburg skyline, embankment as a keyboard
+   COLOUR "Maestro, cinema": near-black #0A0A0A, warm black #141210 bands, ivory text, gold #C9A45C; one gold band
+   TYPE   Bodoni Moda for display (gold italic for emphasis) + Manrope for text; uppercase tracked gold eyebrows
+   LAYOUT full-bleed scene, name in the quiet upper-left; phone: name, then scene, then sections */
+:root{--l0:#C9A45C;--l1:#D99A7E;--l2:#EFE8D8;--l3:#8FA8BC;--band:#141210}
+:root{color-scheme:dark;--bg:#0A0A0A;--ink:#F3EEE2;--mute:#ABA395;--rule:#2A2621;--card:#141210;--goldt:#C9A45C;--link:#D9BC7C;--mal:#141210;--mal2:#141210;--on:#F3EEE2;--onm:#C8C0B0;--gold:#C9A45C}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto}
+h1,h2,h3{font-family:"Bodoni Moda","Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,3.6vw,50px)}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:23px}
+p{margin:0 0 1em}
+a{color:var(--link)}
+.band{padding-block:clamp(56px,7vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+.mal{background:var(--mal);color:var(--on)}
+.mal a{color:var(--gold)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);color:var(--on);display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.brand{font:500 21px/1 "Bodoni Moda","Playfair Display",Georgia,serif;letter-spacing:.05em;color:var(--on);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;margin-left:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--on);text-decoration:none;font-size:15px;font-weight:500;padding:12px 9px;border-radius:0}
+.links a:hover,.links a:focus-visible{background:#ffffff14}
+.langs{display:flex;gap:2px;border:1px solid var(--rule);border-radius:0;padding:2px}
+.langs button{font:500 14px Manrope,sans-serif;color:var(--on);background:none;border:0;border-radius:0;min-width:44px;min-height:40px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold);color:#0A0A0A}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hero h1{font-size:clamp(52px,6.6vw,98px);font-weight:500;line-height:1;color:var(--on)}
+.role{font:600 13px/1.5 Manrope,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 22px}
+.hero .lead{font-size:19px;margin-top:22px}
+.lead{color:var(--onm);max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:0;font:600 16px Manrope,sans-serif;text-decoration:none}
+.btn.gold{background:var(--gold);color:#0A0A0A}
+.btn.gold:hover{background:#D9B872}
+.btn.ghost{border:1px solid var(--on);color:var(--on);font-weight:500}
+.btn.ghost:hover{background:#ffffff12}
+.mal .btn.gold{color:#0A0A0A}
+.facts{background:var(--card);color:var(--on);padding-block:30px;padding-inline:max(5vw,16px);border-block:1px solid var(--rule)}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin:0}
+.fr div{padding:14px 22px;border-left:1px solid var(--rule)}
+.fr dt{font:500 clamp(40px,4.4vw,56px)/1 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--gold)}
+.fr dd{margin:6px 0 0;color:var(--onm);font-size:15px;line-height:1.45}
+.eyebrow{font:600 13px/1.5 Manrope,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.alt{background:var(--card);border-block:1px solid var(--rule)}
+.alt .sc,.alt .award,.alt .panel{background:var(--bg)}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);gap:clamp(28px,5vw,72px);align-items:center}
+.portrait{margin:0}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:0}
+.prose h2{margin-bottom:24px}
+.prose p{max-width:38em}
+.two{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:0;padding:26px 28px}
+.panel h3{margin-bottom:14px}
+.panel+.panel{margin-top:20px}
+.rep dt{font-size:14px;color:var(--mute);margin-top:14px}
+.rep dd{margin:2px 0 0;font:500 19px/1.35 "Bodoni Moda","Playfair Display",Georgia,serif}
+.note{font-size:14px;color:var(--mute);margin:16px 0 0}
+.tl{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:28px;margin:30px 0 0;padding:0;list-style:none}
+.tl li{display:contents}
+.tl .y,.tl .t{border-top:1px solid var(--rule);padding:18px 0}
+.tl .y{font:500 24px/1.15 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--goldt);white-space:nowrap}
+.tl b{display:block;font-weight:500;font-size:18px;margin-bottom:2px}
+.tl span{color:var(--mute)}
+.orch{margin:0;padding:0;list-style:none}
+.orch li{padding:10px 0;border-top:1px solid var(--rule);font-size:16px}
+.orch li:first-child{border-top:0;padding-top:0}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.gal figure{margin:0;position:relative;border-radius:0;overflow:hidden;background:var(--mal)}
+.gal img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.gal .big{grid-column:span 2;grid-row:span 2}
+.gal .big img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:9px 14px;background:#0A0A0Ad9;color:#f3efe5;font-size:14px;line-height:1.35}
+.award{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:48px;background:var(--card);border:1px solid var(--rule);border-radius:0;padding:clamp(20px,3vw,36px)}
+.award img{display:block;width:100%;border-radius:0;box-shadow:0 2px 0 var(--rule)}
+.award .yr{font:500 40px/1 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--goldt);margin-bottom:10px}
+.award h3{margin-bottom:12px}
+.award p{color:var(--mute)}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:34px}
+.pc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:0;padding:24px 26px}
+.pc .src{font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:12px}
+.pc .src time,.pc .src span+span{white-space:nowrap}
+.pc h3{font-size:21px;margin:12px 0 10px}
+.pc p{color:var(--mute);font-size:16px}
+.pc a{margin-top:auto;font-size:15px;font-weight:500}
+.intro{color:var(--mute);max-width:40em;margin-top:14px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px;margin-top:30px}
+.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:0;background:#000}
+.ac-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.ac-head h2{font-size:clamp(42px,5.4vw,74px);font-weight:500}
+.ac-lead{font:italic 500 clamp(21px,2.1vw,27px)/1.3 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--gold);margin:16px 0 0}
+.ac-head p.x{color:var(--onm);margin:0}
+.lin{margin:56px 0 0}
+.lin h3{font-size:21px;margin-bottom:0;color:var(--on)}
+.bar{position:relative;height:12px;border-radius:0;background:linear-gradient(90deg,#3a342b 0 70%,#8a6f3d 70% 93%,var(--gold) 93%);margin:58px 0 60px}
+.mk{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.mk i{position:absolute;font:500 17px/1 "Bodoni Moda","Playfair Display",Georgia,serif;font-style:normal;color:var(--on);white-space:nowrap;left:50%;transform:translateX(-50%);bottom:24px}
+.mk.lo i{bottom:auto;top:24px}
+.mk.st i{left:-4px;transform:none}
+.mk.en i{left:auto;right:-4px;transform:none}
+.lg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:0;padding:0;list-style:none}
+.lg li{border-top:1px solid var(--rule);padding-top:12px;color:var(--onm);font-size:15px;line-height:1.45}
+.lg b{display:block;font:500 19px/1 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--gold);margin-bottom:6px}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:64px}
+.of{background:var(--card);border:1px solid var(--rule);border-radius:0;padding:28px}
+.of svg{width:44px;height:44px;color:var(--gold);margin-bottom:16px}
+.of h3{color:var(--on);margin-bottom:10px}
+.of p{color:var(--onm);margin:0}
+.lower{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:64px;align-items:stretch}
+.pil{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;margin-top:22px}
+.pil b{display:block;color:var(--on);font-weight:500;margin-bottom:4px}
+.pil p{color:var(--onm);font-size:16px;margin:0}
+.cta{background:var(--gold);color:#0A0A0A;border-radius:0;padding:32px;display:flex;flex-direction:column}
+.cta h3{font-size:27px;margin-bottom:12px}
+.cta p{color:#2E2616}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 20px}
+.chips span{border:1px solid #0A0A0A55;border-radius:0;padding:6px 14px;font-size:15px}
+.cta .btns{margin-top:auto}
+.cta .btn.gold{background:#0A0A0A;color:var(--on)}
+.cta .btn.gold:hover{background:#26221c}
+.cta .btn.ghost{border-color:#0A0A0A;color:#0A0A0A}
+.cta .btn.ghost:hover{background:#0A0A0A14}
+.mailtxt{font-size:15px;color:#2E2616;margin:14px 0 0;overflow-wrap:anywhere}
+.mailtxt a{color:#0A0A0A}
+.contact{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+.contact dl{margin:0;display:grid;gap:14px}
+.contact dt{font-size:14px;color:var(--onm)}
+.contact dd{margin:0;font:500 21px/1.25 "Bodoni Moda","Playfair Display",Georgia,serif;overflow-wrap:anywhere}
+.contact dd a{color:var(--on)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--rule);margin-top:48px;padding-top:20px;font-size:14px;color:var(--onm)}
+.lin-wrap{margin-top:30px;border:1px solid var(--rule);border-radius:0;background:var(--card)}
+.lin-fig{position:relative;height:600px;min-width:960px}
+.lin-fig svg{position:absolute;inset:0;width:100%;height:100%}
+.lin-fig text{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.lin-legend{display:flex;flex-wrap:wrap;gap:8px 24px;margin:14px 0 0;color:var(--mute);font-size:14px}
+.lin-legend i{display:inline-block;width:28px;border-top:2px solid var(--mute);vertical-align:middle;margin-right:8px}
+.lin-legend i.d{border-top-style:dashed}
+.chain{display:none;list-style:none;margin:26px 0 0 8px;padding:0 0 0 22px;border-left:2px solid var(--goldt)}
+.chain li{position:relative;padding:0 0 16px 6px}
+.chain li::before{content:"";position:absolute;left:-30px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--goldt)}
+.chain li:last-child{padding-bottom:0}
+.chain li:last-child::before{background:var(--goldt)}
+.chain b{display:block;font-weight:500}
+.chain span{color:var(--mute);font-size:14px}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:34px}
+.lane{background:var(--card);border:1px solid var(--rule);border-radius:0;padding:24px 26px}
+.lane h3{font-size:21px;margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.lane h3 i{flex:none;width:28px;height:4px;border-radius:0}
+.lane ul{margin:0;padding:0;list-style:none}
+.lane li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;color:var(--mute)}
+.lane li:first-child{border-top:0;padding-top:0}
+.lane li.end{font-style:italic}
+.refs{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:13px}
+.refs a,.refs span{padding:3px 0}
+.refs a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+.refs a::after{content:" ↗"}
+.refs span{color:var(--mute)}
+.srcs{margin-top:22px;color:var(--mute);font-size:14px}
+.srcs summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;color:var(--ink)}
+.srcs ul{columns:2;column-gap:32px;margin:6px 0 0;padding-left:18px}
+.srcs li{break-inside:avoid;padding:3px 0}
+.srcs a{overflow-wrap:anywhere}
+.schools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.sc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:0;padding:26px 28px}
+.sy{font:500 clamp(42px,4.4vw,58px)/1 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--goldt);margin-bottom:12px}
+.sc h3{margin-bottom:12px}
+.sc p{color:var(--mute);font-size:16px}
+.sc p.me{color:var(--ink);border-left:3px solid var(--goldt);padding-left:14px;margin-top:auto}
+.tl .refs{margin-top:6px}
+.hero{position:relative;background:var(--bg);color:var(--on);min-height:min(100svh - 64px,820px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 40%;z-index:-2}
+.shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0A0A0A 0%,rgba(10,10,10,.88) 28%,rgba(10,10,10,.25) 56%,rgba(10,10,10,0) 72%),linear-gradient(0deg,#0A0A0A 0,rgba(10,10,10,0) 24%)}
+.hero-copy{padding:clamp(64px,10vh,120px) max(5vw,16px);max-width:min(54vw,680px)}
+.eyebrow::before,.role::before{content:"";display:inline-block;width:38px;height:9px;margin:0 12px 2px 0;vertical-align:middle;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 9'%3E%3Cpath d='M1 5.2 27 4.4' stroke='%23C9A45C' stroke-width='1.3' stroke-linecap='round'/%3E%3Cpath d='M26 4.5c2.4-2.6 8-3 10.6-1.4 1.5.9 1.2 2.6-.9 3.2-3.4.9-7.4.6-9.7-1.8z' fill='%23C9A45C'/%3E%3C/svg%3E") no-repeat center/contain}
+.banner{position:relative;min-height:clamp(340px,40vw,540px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;border-top:1px solid var(--rule)}
+.banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0A0A0A 0,rgba(10,10,10,.72) 38%,rgba(10,10,10,.2) 100%)}
+.banner .bc{width:100%;padding:0 max(5vw,16px) clamp(26px,4vw,44px)}
+.banner .bc>div{max-width:1240px;margin-inline:auto}
+.banner .intro{color:var(--onm);max-width:40em}
+.split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,80px);align-items:center;margin-bottom:clamp(36px,5vw,64px)}
+.split.rev{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);margin-bottom:0}
+.split>img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.intro.big{font-size:18px;color:var(--mute);max-width:36em}
+.trail{margin:calc(-1 * clamp(20px,3vw,48px)) calc(-1 * max(5vw,16px)) 0;line-height:0}
+.trail img{display:block;width:100%;max-width:1600px;margin-inline:auto;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 82%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 82%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cgrid>img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover}
+.cx{color:var(--onm);margin-top:16px;max-width:32em}
+.cgrid dl{margin:28px 0 0;display:grid;gap:14px}
+.cgrid dt{font-size:14px;color:var(--onm)}
+.cgrid dd{margin:0;font:500 21px/1.25 "Bodoni Moda","Playfair Display",Georgia,serif;overflow-wrap:anywhere}
+.cgrid dd a{color:var(--on)}
+.about .prose p.a4{color:var(--ink);font:italic 500 20px/1.5 "Bodoni Moda","Playfair Display",Georgia,serif;border-left:1px solid var(--gold);padding-left:18px;margin-top:22px}
+@media(max-width:900px){.split,.split.rev,.cgrid{grid-template-columns:minmax(0,1fr)}.split>img{max-width:460px;aspect-ratio:3/2}.split.rev>img{order:-1}}
+@media(max-width:760px){.hero{min-height:0;display:block}.hero-img{position:relative;inset:auto;height:auto;aspect-ratio:4/3;object-position:72% 30%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}.shade{display:none}.hero-copy{max-width:none;margin-top:-56px;position:relative;padding-top:0;padding-bottom:44px}.banner{min-height:420px}.banner>img{object-position:50% 40%}}
+.tl .films{display:block;margin-top:12px;padding:12px 16px;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--gold);color:var(--ink)}
+.tl .films b{font:600 12px/1.4 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.tl .films .fl{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:4px 0;color:var(--ink)}
+.tl .films .fl+.fl{border-top:1px solid var(--rule)}
+.tl .films i{font:italic 500 19px/1.3 "Bodoni Moda","Playfair Display",Georgia,serif;color:var(--ink)}
+.tl .films em{font-style:normal;font-size:14px;color:var(--mute);margin-right:auto}
+.tl .films a{font-size:13px;color:var(--link);text-decoration:underline;text-underline-offset:2px}
+.tl .films a::after{content:" ↗"}
+@media(max-width:1000px){.lg{grid-template-columns:repeat(2,minmax(0,1fr))}.offer{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.schools{grid-template-columns:minmax(0,1fr)}.lanes{grid-template-columns:minmax(0,1fr)}.two,.lower,.ac-head,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.top{flex-wrap:wrap;row-gap:4px}.links{order:3;width:100%;margin-left:-9px}.langs{margin-left:auto}.about,.award{grid-template-columns:minmax(0,1fr)}.portrait{max-width:420px}.award img{max-width:300px}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .big{grid-row:auto}.gal .big img{position:static;aspect-ratio:3/4}}
+@media(max-width:600px){.lin-wrap{display:none}.chain{display:block}.srcs ul{columns:1}.lane{padding:22px}.tl{grid-template-columns:minmax(0,1fr)}.tl .t{border-top:0;padding-top:0}.tl .y{padding-bottom:6px}.lg,.pil{grid-template-columns:minmax(0,1fr)}.fr div{border-left:0;border-top:1px solid var(--rule);padding-inline:0}.panel,.pc,.of,.cta,.sc{padding:22px}.gal{gap:8px}.gal figcaption{font-size:13px;padding:7px 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top" data-t="nm">Aleksandr Dmitriev</a>
+  <nav class="links scroll" aria-label="Menu">
+    <a href="#about" data-t="n1">O artyście</a>
+    <a href="#career" data-t="n2">Kariera</a>
+    <a href="#stage" data-t="n6">Galeria</a>
+    <a href="#press" data-t="n3">W prasie</a>
+    <a href="#school" data-t="n8">Wykształcenie</a>
+    <a href="#academy">Dmitriev Academy</a>
+    <a href="#contact" data-t="n5">Kontakt</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
+    <button type="button" id="l-fr" data-l="fr" aria-pressed="false">FR</button>
+    <button type="button" id="l-ru" data-l="ru" aria-pressed="false">RU</button>
+    <button type="button" id="l-pl" data-l="pl" aria-pressed="true">PL</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-img" src="img/hero-baton.jpg" width="2000" height="848" alt="" fetchpriority="high">
+  <div class="shade" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="role" data-t="h1">Dyrygent · pianista · pedagog</p>
+    <h1 id="hname">Aleksandr<br><em>Dmitriev</em></h1>
+    <p class="lead" data-t="h2">Wychowanek Konserwatorium Petersburskiego i klasy Marissa Jansonsa. Prowadził opery w Rosji i w Turcji, nagrał muzykę do ponad dwudziestu filmów, a dziś uczy w Paryżu i otwiera Dmitriev Academy.</p>
+    <div class="btns">
+      <a class="btn gold" href="#career" data-t="h3">Poznaj karierę</a>
+      <a class="btn ghost" href="#academy" data-t="h4">Odkryj Dmitriev Academy</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fakty">
+  <dl class="fr wrap">
+    <div><dt>20+</dt><dd data-t="f1">filmów z muzyką Tuomasa Kantelinena nagraną pod jego batutą</dd></div>
+    <div><dt>6</dt><dd data-t="f2">krajów, w których dyrygował i uczył: Rosja, Turcja, Finlandia, Rumunia, Włochy, Francja</dd></div>
+    <div><dt>2</dt><dd data-t="f3">teatry operowe prowadzone jako dyrygent główny: Syktywkar i Mersin</dd></div>
+    <div><dt>3</dt><dd data-t="f4">języki lekcji: francuski, angielski i rosyjski</dd></div>
+  </dl>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <figure class="portrait"><img src="img/portrait.jpg" width="760" height="950" alt="Aleksandr Dmitriev, portret" data-a="pa"></figure>
+    <div class="prose">
+      <div class="eyebrow" data-t="n1">O artyście</div>
+      <h2 data-t="a0">Muzyk szkoły petersburskiej</h2>
+      <p data-t="a1">Aleksandr Jurjewicz Dmitriev uczył się muzyki w Leningradzie. W tamtejszym Konserwatorium, najstarszym w Rosji, ukończył dwie specjalności: dyrygenturę chóralną u Tatyany Hitrovej, chórmistrzyni Kapeli Petersburskiej, i dyrygenturę operowo-symfoniczną u Marissa Jansonsa, jednego z najwybitniejszych dyrygentów swojego pokolenia.</p>
+      <p data-t="a2">Potem przyszły lata pracy w teatrze i w studiu nagraniowym. Był dyrygentem głównym oper w Syktywkarze i w tureckim Mersin, dyrygował w Pietrozawodsku, a z fińskim kompozytorem Tuomasem Kantelinenem nagrał muzykę do ponad dwudziestu filmów oraz jego balet «Królowa Śniegu» z orkiestrą Fińskiej Opery Narodowej.</p>
+      <p data-t="a3">Jest też pianistą: akompaniuje śpiewakom i tancerzom, a jako korepetytor przygotowuje solistów do ról. Od 2016 roku mieszka w Paryżu, gdzie uczy śpiewu i muzyki i prowadzi chór dziecięcy pracujący metodą bel canto. Regularnie wraca na scenę w Syktywkarze; za «Małą Syrenkę» otrzymał tam w 2023 roku dyplom laureata w kategorii «Najlepszy spektakl».</p>
+        <p class="a4" data-t="a4">Dmitriev Academy to kolejny krok tej drogi: miejsce, w którym to, czego nauczył się od swoich mistrzów, trafi do uczniów w ich własnym języku.</p>
+    </div>
+  </div>
+</section>
+
+<section id="career">
+  <div class="banner">
+    <img src="img/podium.jpg" width="1800" height="764" alt="" loading="lazy">
+    <div class="bc"><div>
+      <div class="eyebrow" data-t="n2">Kariera</div>
+      <h2 data-t="c0">Od Sankt Petersburga do Paryża</h2>
+      <p class="intro" data-t="c00">Teatry operowe i baletowe, studia nagraniowe, orkiestry w sześciu krajach. Najważniejsze etapy, od pierwszych nagrań w Sankt Petersburgu po dzisiejszą pracę w Paryżu.</p>
+    </div></div>
+  </div>
+  <div class="band" style="padding-top:clamp(32px,4vw,56px)">
+  <div class="wrap two">
+    <div>
+      <ol class="tl">
+        <li><div class="y">1999–2006</div><div class="t"><b data-t="c3a">Muzyka filmowa Tuomasa Kantelinena</b><span data-t="c3b">Nagrania muzyki do ponad dwudziestu filmów w Rosji i w Finlandii, z orkiestrami Filharmonii Petersburskiej, Radia i Telewizji Petersburga oraz teatru Zazerkalje. Kantelinen to jeden z najbardziej znanych fińskich kompozytorów filmowych; skomponował też muzykę do «Mongoła», filmu nominowanego do Oscara.</span><span class="films"><b data-t="c3f">W napisach filmów jako dyrygent</b><span class="fl"><i>Pahat pojat</i><em>2003</em><a href="https://elonet.finna.fi/Record/kavi.elonet_elokuva_1077609">Elonet</a><a href="https://www.imdb.com/title/tt0323551/fullcredits/">IMDb</a></span><span class="fl"><i>Pelikaanimies</i><em>2004</em><a href="https://www.finna.fi/Record/kavi.elonet_elokuva_1255119">Elonet</a></span><span class="fl"><i>Matti</i><em>2006</em><a href="https://elonet.finna.fi/Record/kavi.elonet_elokuva_1289814">Elonet</a><a href="https://www.imdb.com/title/tt0390245/fullcredits/">IMDb</a></span></span><span class="refs"><a href="https://komiopera.ru/dnevnik-festivalya-tvorcheskaya-vstrecha-s-aleksandrom-dmitrievym/">komiopera.ru</a><a href="https://musicfinland.com/en/news/tuomas-kantelinen-is-searching-for-divinity">musicfinland.com</a><a href="https://moviemusicuk.us/2008/06/06/mongol-tuomas-kantelinen/">moviemusicuk.us</a></span></div></li>
+        <li><div class="y">2001–2002</div><div class="t"><b data-t="c4a">Akademia Kultury w Sankt Petersburgu</b><span data-t="c4b">Wykładał dyrygenturę chóralną na uczelni założonej w 1918 roku, dziś Państwowym Instytucie Kultury, jednej z największych uczelni artystycznych w Rosji.</span><span class="refs"><a href="https://www.kp.ru/edu/sankt-peterburg/spbgik/">kp.ru</a><a href="https://en.wikipedia.org/wiki/Saint_Petersburg_State_Institute_of_Culture">Wikipedia: Saint Petersburg State Institute of Culture</a></span></div></li>
+        <li><div class="y">2002–2003</div><div class="t"><b data-t="c5a">Teatr Muzyczny Republiki Karelii</b><span data-t="c5b">Dyrygował w Pietrozawodsku, w największym teatrze muzycznym Karelii, działającym od 1955 roku.</span><span class="refs"><a href="https://tonkosti.ru/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0">tonkosti.ru</a></span></div></li>
+        <li><div class="y">2005–2006</div><div class="t"><b data-t="c6a">Opera Komi, Syktywkar</b><span data-t="c6b">Dyrygent główny i kierownik muzyczny Teatru Opery i Baletu Republiki Komi, działającego od 1958 roku. Przygotował m.in. «Don Pasquale», «Giselle» i balet «Jag-Mort», który do dziś należy do «Złotej kolekcji» teatru.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Syktyvkar">Wikipedia: Syktyvkar</a><a href="https://komiopera.ru/poster/jag-mort-23-08/">komiopera.ru</a></span></div></li>
+        <li><div class="y">2005–2018</div><div class="t"><b data-t="c7a">Orkiestry w Rosji i Europie</b><span data-t="c7b">Współpraca z Orkiestrą Radia i Telewizji Sankt Petersburga, Filharmonią w Ploeszti (Rumunia), orkiestrą kameralną DSO i Orkiestrą Symfoniczną im. Antonia Vivaldiego (Włochy).</span></div></li>
+        <li><div class="y">2007–2008</div><div class="t"><b data-t="c8a">Opera w Mersin, Turcja</b><span data-t="c8b">Dyrygent główny i kierownik muzyczny Państwowej Opery i Baletu w Mersin, jednej ze scen tureckiej Opery i Baletu Państwowego, działającej od 1992 roku.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Turkish_State_Opera_and_Ballet">Wikipedia: Turkish State Opera and Ballet</a></span></div></li>
+        <li><div class="y">2013</div><div class="t"><b data-t="c9a">«Królowa Śniegu» w Helsinkach</b><span data-t="c9b">Z orkiestrą Fińskiej Opery Narodowej nagrywa balet Kantelinena «Lumikuningatar», zamówiony przez Fiński Balet Narodowy. Fińska Opera Narodowa, działająca od 1911 roku, to jedyny zawodowy teatr operowy w Finlandii.</span><span class="refs"><a href="https://operavision.eu/partner/finnish-national-opera-and-ballet">operavision.eu</a></span></div></li>
+        <li><div class="y">2014–2016</div><div class="t"><b>Helsinki</b><span data-t="c10b">Dyrygent chóru i nauczyciel muzyki w szkole Superkids.</span></div></li>
+        <li><div class="y">2016</div><div class="t"><b data-t="c11a">Paryż</b><span data-t="c11b">Przeprowadza się do Francji. Od 2018 roku uczy śpiewu i muzyki w szkole Teremok, gdzie prowadzi chór dziecięcy pracujący metodą bel canto.</span></div></li>
+        <li><div class="y">2019</div><div class="t"><b data-t="c12a">Theodorakis i Carmen</b><span data-t="c12b">W styczniu nagrywa poemat symfoniczny Mikisa Theodorakisa «Miłość i śmierć» dla Alexandry Gravas z Orkiestrą Filharmonii Petersburskiej. W kwietniu prowadzi «Carmen» na festiwalu Syktywkarska Wiosna i pracuje z solistami nad francuską wymową.</span></div></li>
+        <li><div class="y">2020</div><div class="t"><b data-t="c13a">Festiwal «Złote Jaskółki»</b><span data-t="c13b">Dyryguje na festiwalu baletowym w Syktywkarze i prowadzi spotkanie twórcze ze studentami Kolegium Sztuk Republiki Komi.</span></div></li>
+        <li><div class="y">2022–2023</div><div class="t"><b data-t="c14a">Balety Kantelinena w Operze Komi</b><span data-t="c14b">Kierownictwo muzyczne nowych inscenizacji «Małej Syrenki» (2022) i «Królowej Śniegu» (2023). Za «Małą Syrenkę» otrzymuje dyplom laureata w kategorii «Najlepszy spektakl» (balet).</span></div></li>
+        <li><div class="y">2024</div><div class="t"><b data-t="c15a">Opera Komi</b><span data-t="c15b">Dyryguje «Małą Syrenką», «Carmen» i «Giselle».</span></div></li>
+        <li><div class="y">2026</div><div class="t"><b data-t="c16a">Kiszyniów i Włochy</b><span data-t="c16b">W kwietniu prowadzi wieczór pamięci Fiodora Szalapina w Kiszyniowie. W sierpniu uczy na kursie Classical Choir w letniej akademii Theatre of Eternal Values.</span></div></li>
+      </ol>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3 data-t="r0">Wybrany repertuar</h3>
+        <dl class="rep">
+          <dt data-t="r1">Opera</dt><dd data-t="rD">Donizetti, Don Pasquale</dd><dd data-t="r3">Rimski-Korsakow, Mozart i Salieri</dd><dd data-t="rB">Bizet, Carmen</dd>
+          <dt data-t="r4">Balet</dt><dd data-t="rA">Adam, Giselle</dd><dd data-t="r5">Kantelinen, Mała Syrenka</dd><dd data-t="r6">Kantelinen, Królowa Śniegu</dd><dd data-t="r7">Perepielica, Jag-Mort</dd>
+          <dt data-t="r8">Musical</dt><dd data-t="r9">Glebow, Milionerka</dd>
+          <dt data-t="r10">Nagranie symfoniczne</dt><dd data-t="r11">Theodorakis, Miłość i śmierć</dd>
+        </dl>
+        <p class="note" data-t="r12">Spektakle w Operze Komi w Syktywkarze; poemat symfoniczny nagrany z Orkiestrą Filharmonii Petersburskiej dla Alexandry Gravas (2019).</p>
+      </div>
+      <div class="panel">
+        <h3 data-t="e0">Orkiestry, z którymi pracował</h3>
+        <ul class="orch">
+          <li data-t="e1">Orkiestra Filharmonii Petersburskiej</li>
+          <li data-t="e2">Orkiestra Radia i Telewizji Sankt Petersburga</li>
+          <li data-t="e3">Orkiestra Gubernatorska Sankt Petersburga</li>
+          <li data-t="e4">Orkiestra teatru muzycznego Zazerkalje, Sankt Petersburg</li>
+          <li data-t="e5">Orkiestra Fińskiej Opery Narodowej, Helsinki</li>
+          <li data-t="e6">Filharmonia w Ploeszti, Rumunia</li>
+          <li data-t="e7">Orkiestra kameralna DSO, Włochy</li>
+          <li data-t="e8">Orkiestra Symfoniczna im. Antonia Vivaldiego, Włochy</li>
+          <li data-t="e9">Orkiestry oper w Syktywkarze, Mersin i Pietrozawodsku</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+  </div>
+</section>
+
+<section class="band alt" id="stage">
+  <div class="wrap">
+    <div class="eyebrow" data-t="n6">Galeria</div>
+    <h2 data-t="s0">Na scenie i za kulisami</h2>
+    <p class="intro" data-t="s00">Chwile po spektaklach, które poprowadził.</p>
+    <div class="gal">
+      <figure class="big"><img src="img/snow-queen.jpg" width="1000" height="1333" loading="lazy" alt="Aleksandr Dmitriev z tancerką w roli Królowej Śniegu" data-a="ga1"><figcaption data-t="gc1">Po «Królowej Śniegu» Kantelinena</figcaption></figure>
+      <figure><img src="img/carmen.jpg" width="720" height="960" loading="lazy" alt="Aleksandr Dmitriev z Carmen i Escamillem na scenie" data-a="ga2"><figcaption data-t="gc2">«Carmen» Bizeta: z Carmen i Escamillem</figcaption></figure>
+      <figure><img src="img/ballet.jpg" width="720" height="960" loading="lazy" alt="Aleksandr Dmitriev z zespołem baletu" data-a="ga3"><figcaption data-t="gc3">Z zespołem baletu po spektaklu</figcaption></figure>
+      <figure><img src="img/snow-queen-soloists.jpg" width="720" height="960" loading="lazy" alt="Aleksandr Dmitriev z solistami baletu Królowa Śniegu" data-a="ga4"><figcaption data-t="gc4">«Królowa Śniegu»: z solistami</figcaption></figure>
+      <figure><img src="img/carmen-soloists.jpg" width="720" height="960" loading="lazy" alt="Aleksandr Dmitriev z artystkami po przedstawieniu Carmen" data-a="ga5"><figcaption data-t="gc5">«Carmen»: po przedstawieniu</figcaption></figure>
+    </div>
+    <div class="award">
+      <img src="img/diploma-2023.jpg" width="900" height="1200" loading="lazy" alt="Dyplom laureata dla Aleksandra Dmitrieva, Syktywkar 2023" data-a="aa">
+      <div>
+        <div class="yr">2023</div>
+        <h3 data-t="w1">Dyplom laureata XI Republikańskiego Konkursu Teatralnego im. Stiepana Jermolina</h3>
+        <p data-t="w2">Kategoria «Najlepszy spektakl» (balet). Przyznany Aleksandrowi Dmitrievowi jako dyrygentowi-realizatorowi «za wysoki profesjonalizm w stworzeniu baletu Mała Syrenka T. Kantelinena» w Akademickim Teatrze Opery i Baletu Republiki Komi.</p>
+        <p data-t="w3" style="margin:0">Przyznają Ministerstwo Kultury Republiki Komi i Związek Działaczy Teatralnych Republiki Komi. Syktywkar, 2023.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="press">
+  <div class="wrap">
+    <div class="eyebrow" data-t="n3">W prasie</div>
+    <h2 data-t="p0">Co piszą teatry i prasa</h2>
+    <p class="intro" data-t="p1">Wybór materiałów z prasy i ze stron instytucji, z którymi współpracował. Streszczenia w tłumaczeniu, oryginały pod linkami.</p>
+    <div class="press">
+      <article class="pc"><div class="src"><span data-t="s1">Magazyn «Region», Republika Komi</span><time datetime="2019-04-18">18.04.2019</time></div><h3 data-t="t1">«Hiszpańskie» spektakle rozgrzeją Syktywkarską Wiosnę</h3><p data-t="d1">Zapowiedź festiwalu: «Carmen» poprowadzi Aleksandr Dmitriev z Francji, zaproszony, by nadać spektaklowi francuski charakter i dopracować wymowę solistów. Magazyn przypomina jego drogę od klasy Marissa Jansonsa po Syktywkar, Mersin i Helsinki.</p><a href="https://ourreg.ru/2019/04/18/tepla-syktyvkarskoj-vesne-2019-dobavjat-ispanskie-spektakli-s-priglashennymi-ispolniteljami/" data-t="kru">Czytaj oryginał (po rosyjsku)</a></article>
+      <article class="pc"><div class="src"><span data-t="s2">Teatr Opery i Baletu Republiki Komi</span><time datetime="2020-11-20">20.11.2020</time></div><h3 data-t="t2">Dziennik festiwalu: spotkanie twórcze z Aleksandrem Dmitriewem</h3><p data-t="d2">Rozmowa ze studentami Kolegium Sztuk o zawodzie dyrygenta, doborze muzyków, próbach i trasach. Na koniec zachęcał młodych, by oddawali się muzyce bez reszty.</p><a href="https://komiopera.ru/dnevnik-festivalya-tvorcheskaya-vstrecha-s-aleksandrom-dmitrievym/" data-t="kru">Czytaj oryginał (po rosyjsku)</a></article>
+      <article class="pc"><div class="src"><span data-t="s2">Teatr Opery i Baletu Republiki Komi</span><time>2024</time></div><h3 data-t="t3">Parada dyrygentów w Operze Komi</h3><p data-t="d3">Teatr zaprasza dyrygentów z całej Rosji, Włoch i Francji. Operę «Carmen» prowadzi Aleksandr Dmitriev (Francja).</p><a href="https://komiopera.ru/parad-dirizhjorov-v-akademicheskom-teatre-opery-i-baleta-respubliki-komi/" data-t="kru">Czytaj oryginał (po rosyjsku)</a></article>
+      <article class="pc"><div class="src"><span data-t="s2">Teatr Opery i Baletu Republiki Komi</span><span data-t="w4">repertuar</span></div><h3 data-t="t4">Jag-Mort, legendarny balet ze «Złotej kolekcji»</h3><p data-t="d4">Na afiszu spektaklu Aleksandr Dmitriev figuruje jako kierownik muzyczny. Balet przygotował jako dyrygent główny teatru.</p><a href="https://komiopera.ru/poster/jag-mort-23-08/" data-t="kru">Czytaj oryginał (po rosyjsku)</a></article>
+      <article class="pc"><div class="src"><span data-t="s5">Teremok, Paryż</span><span data-t="w5">od 2018</span></div><h3 data-t="t5">Pedagog śpiewu i muzyki</h3><p data-t="d5">Rosyjska szkoła w Paryżu przedstawia go jako doświadczonego pedagoga, dyrygenta i pianistę z Sankt Petersburga, prowadzącego chór dziecięcy metodą bel canto.</p><a href="https://teremok.fr/enseignants/" data-t="kfr">Czytaj oryginał (po francusku)</a></article>
+      <article class="pc"><div class="src"><span>Theatre of Eternal Values, Piacenza</span><time>2026</time></div><h3 data-t="t6">Classical Choir w NirmalArts Academy</h3><p data-t="d6">Kurs śpiewu chóralnego oparty na bel canto: oddech przeponowy, swobodna emisja, intonacja i słuchanie własnego głosu w zespole.</p><a href="https://theatreofeternalvalues.com/courses/classical-choir" data-t="ken">Czytaj oryginał (po angielsku)</a></article>
+    </div>
+    <div id="videos" hidden>
+      <h2 data-t="v0" style="margin-top:72px">Posłuchaj i zobacz</h2>
+      <div class="vids" id="vidlist"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="school">
+  <div class="wrap">
+    <div class="split">
+      <img src="img/baton-score.jpg" width="880" height="1097" alt="" loading="lazy">
+      <div>
+        <div class="eyebrow" data-t="n8">Wykształcenie</div>
+    <h2 data-t="S0">Szkoła, z której wyrósł</h2>
+    <p class="intro big" data-t="S1">Aleksandr uczył się w Leningradzie, najpierw w Muzycznym Liceum Pedagogicznym (1982–1985), potem w Konserwatorium. Petersburska szkoła to coś więcej niż dyplom: to łańcuch mistrzów i uczniów, w którym rzemiosło przechodzi z rąk do rąk. Aleksandr wyrósł z trzech jej tradycji.</p>
+      </div>
+    </div>
+    <div class="schools">
+      <article class="sc"><div class="sy">1862</div><h3 data-t="S2a">Konserwatorium Petersburskie</h3><p data-t="S2b">Pierwsze konserwatorium w Rosji, założone w 1862 roku przez Antona Rubinsteina. Czajkowski był w gronie jego pierwszych absolwentów, kształcili się tu Prokofiew i Szostakowicz, a wykładał Rimski-Korsakow, którego imię uczelnia nosi od 1944 roku.</p><p class="me" data-t="S2c">Tu Aleksandr ukończył dyrygenturę chóralną (1993) i operowo-symfoniczną (1996).</p><span class="refs"><a href="https://en.wikipedia.org/wiki/Saint_Petersburg_Conservatory">Wikipedia: Saint Petersburg Conservatory</a><a href="https://mahlerfoundation.org/?p=4501">mahlerfoundation.org</a><a href="https://visit-petersburg.ru/en/leisure/places/tp-198805-sankt-peterburgskaya-konservatoriya-im-n-a-rimskogo-korsakova/">visit-petersburg.ru</a><a href="https://www.idmmei.org/record.php?id=2884">idmmei.org</a><a href="https://www.lonelyplanet.com/pois/374655">lonelyplanet.com</a></span></article>
+      <article class="sc"><div class="sy">60+</div><h3 data-t="S3a">Leningradzka szkoła dyrygencka</h3><p data-t="S3b">Klasę dyrygentury założył tu w latach 20. XX wieku Nikołaj Malko. Jego uczeń Ilja Musin uczył w niej przez ponad sześćdziesiąt lat i wychował m.in. Jurija Temirkanowa, Siemiona Byczkowa, Wasilija Sinajskiego i Marissa Jansonsa. Z tej klasy wyrosła tak zwana leningradzka szkoła dyrygencka.</p><p class="me" data-t="S3c">Aleksandr studiował w klasie Marissa Jansonsa, wówczas szefa Filharmonii w Oslo, później Orkiestry Symfonicznej Radia Bawarskiego (2003–2019) i Royal Concertgebouw Orchestra (2004–2015).</p><span class="refs"><a href="https://journals-21.hulib.helsinki.fi/Gazeta_Sasha/article/download/3252/2421/11939">helsinki.fi</a><a href="https://en.wikipedia.org/wiki/Ilya_Musin_(conductor)">Wikipedia: Ilya Musin (conductor)</a><a href="https://ilyamusin.com/">ilyamusin.com</a><a href="https://concertgebouworkest.nl/en/mariss-jansons">concertgebouworkest.nl</a><a href="https://en.wikipedia.org/wiki/Mariss_Jansons">Wikipedia: Mariss Jansons</a></span></article>
+      <article class="sc"><div class="sy">1479</div><h3 data-t="S4a">Tradycja chóralna Kapeli</h3><p data-t="S4b">Kapela Petersburska to najstarsza działająca instytucja muzyczna Rosji. Jej historia sięga chóru założonego w Moskwie w 1479 roku. Za Piotra Wielkiego chór stał się kapelą dworską i towarzyszył carowi, a w 1946 roku na jego bazie powstała Szkoła Chóralna. W 2000 roku chór Kapeli otrzymał nagrodę Liliane Bettencourt za śpiew chóralny.</p><p class="me" data-t="S4c">Dyrygentury chóralnej uczyła Aleksandra Tatyana Hitrova, chórmistrzyni Kapeli i profesor Katedry Dyrygentury Chóralnej Konserwatorium.</p><span class="refs"><a href="https://en.wikipedia.org/wiki/Imperial_Chapel">Wikipedia: Imperial Chapel</a><a href="https://encspb.ru/object/2804033437?lc=en">encspb.ru</a><a href="https://kudago.com/spb/place/kapella-spb/">kudago.com</a><a href="https://bigenc.ru/c/gosudarstvennaia-akademicheskaia-kapella-sankt-peterburga-13bdbb">bigenc.ru</a><a href="https://notes.tarakanov.net/katalog/kompozitori/a_-mihailov/">tarakanov.net</a><a href="https://www.conservatory.ru/people/content/skonchalas-tatyana-ivanovna-khitrova">conservatory.ru</a></span></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="lineage" style="padding-top:clamp(8px,2vw,24px)">
+  <div class="wrap">
+    <div class="split rev">
+      <div>
+        <div class="eyebrow" data-t="n7">Rodowód</div>
+    <h2 data-t="L0">Osiem pokoleń od Haydna</h2>
+    <p class="intro big" data-t="L1">Kto uczył Aleksandra, a kto jego nauczycieli? Od jego dwóch profesorów, Marissa Jansonsa i Tatyany Hitrovej, cztery nici prowadzą w głąb historii; za obojgiem stoi Nikołaj Malko. Najdłuższa udokumentowana nić biegnie przez Straussa, Liszta i Beethovena aż do Haydna.</p>
+      </div>
+      <img src="img/scores-library.jpg" width="880" height="1097" alt="" loading="lazy">
+    </div>
+    <div class="lin-wrap scroll"><div class="lin-fig"><svg id="linsvg" role="img" aria-label="Mapa nauczycieli: cztery linie od Haydna, Brucknera i Bałakiriewa do Aleksandra Dmitrieva"></svg></div></div>
+    <ol class="chain" id="chain" aria-label="Haydn → Dmitriev"></ol>
+    <div class="lin-legend"><span><i></i><span data-t="L2a">studia lub lekcje</span></span><span><i class="d"></i><span data-t="L2b">asystentura lub opieka mentora</span></span><span data-t="L2c">Pozycja na osi: rok urodzenia</span><span data-t="L2d">Pod każdym ogniwem w kartach poniżej podane są źródła.</span></div>
+    <div class="lanes">
+      <div class="lane"><h3><i style="background:var(--l0)"></i><span data-t="La0">Wiedeń i Weimar</span></h3><ul>
+        <li><span data-t="Lw1">Jansons uczył się w Wiedniu u Hansa Swarowsky'ego (1969).</span><span class="refs"><a href="https://britannica.com/print/article/914270">britannica.com</a></span></li>
+        <li><span data-t="Lw2">Swarowsky studiował dyrygenturę u Felixa Weingartnera i Richarda Straussa, a teorię u Schönberga i Weberna.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Hans_Swarowsky">Wikipedia: Hans Swarowsky</a></span></li>
+        <li><span data-t="Lw3">Strauss był asystentem Hansa von Bülowa w Meiningen.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Richard_Strauss">Wikipedia: Richard Strauss</a></span></li>
+        <li><span data-t="Lw4">Bülow był jednym z pierwszych uczniów Liszta, Weingartner jednym z ostatnich (Weimar, 1883).</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Hans_von_B%C3%BClow">Wikipedia: Hans von Bülow</a><a href="https://www.britannica.com/biography/Felix-Weingartner">britannica.com</a></span></li>
+        <li><span data-t="Lw5">Liszt uczył się w Wiedniu u Carla Czerny'ego.</span><span class="refs"><a href="https://musiclib-exhibits.library.yale.edu/exhibits/liszt/liszt_lithograph_young.html">library.yale.edu</a></span></li>
+        <li><span data-t="Lw6">Czerny brał lekcje u Beethovena (1801–1803).</span><span class="refs"><a href="https://interlude.hk/carl-czerny-born-on-february-21-1791-beethovens-student-and-liszts-teacher/">interlude.hk</a><a href="https://en.wikipedia.org/wiki/Carl_Czerny">Wikipedia: Carl Czerny</a></span></li>
+        <li><span data-t="Lw7">Beethoven uczył się w Wiedniu u Haydna (od 1792).</span><span class="refs"><a href="https://exhibitions.lib.umd.edu/piano-genealogies/pianist-bios/beethoven-tradition">lib.umd.edu</a></span></li>
+      </ul></div>
+      <div class="lane"><h3><i style="background:var(--l2)"></i><span data-t="La2">Sankt Petersburg: dyrygentura symfoniczna</span></h3><ul>
+        <li><span data-t="Lp1">Profesorem dyrygentury operowo-symfonicznej Aleksandra był Mariss Jansons.</span></li>
+        <li><span data-t="Lp2">Jansons uczył się w Leningradzie u Nikołaja Rabinowicza (od 1957).</span><span class="refs"><a href="https://limelight-arts.com.au/news/mariss-jansons-has-died/">limelight-arts.com.au</a></span></li>
+        <li><span data-t="Lp3">Rabinowicz był uczniem Nikołaja Malki i Aleksandra Gauka (dyplom 1931).</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Nikolai_Rabinovich">Wikipedia: Nikolai Rabinovich</a><a href="https://www.krugosvet.ru/enc/kultura_i_obrazovanie/muzyka/GAUK_ALEKSANDR_VASILEVICH.html">krugosvet.ru</a></span></li>
+        <li><span data-t="Lp4">Malko, uważany za ojca rosyjskiej dyrygentury orkiestrowej, uczył się u Rimskiego-Korsakowa, Lyadowa i Glazunowa, a dyrygentury u Nikołaja Czerepnina. Gauk także u Czerepnina.</span><span class="refs"><a href="https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/malko-nicolai-actually-nikolai-andreievich">encyclopedia.com</a><a href="https://www.krugosvet.ru/enc/kultura_i_obrazovanie/muzyka/GAUK_ALEKSANDR_VASILEVICH.html">krugosvet.ru</a><a href="https://journals-21.hulib.helsinki.fi/Gazeta_Sasha/article/download/3252/2421/11939">helsinki.fi</a></span></li>
+        <li><span data-t="Lp5">Czerepnin był uczniem Rimskiego-Korsakowa, a Rimski-Korsakow wyrósł w kręgu Milija Bałakiriewa.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Nicolai_Tcherepnin">Wikipedia: Nicolai Tcherepnin</a><a href="https://en.wikipedia.org/wiki/Mily_Balakirev">Wikipedia: Mily Balakirev</a></span></li>
+      </ul></div>
+      <div class="lane"><h3><i style="background:var(--l1)"></i><span data-t="La1">Wiedeń i Bayreuth</span></h3><ul>
+        <li><span data-t="Lb1">Jansons studiował też u Herberta von Karajana w Salzburgu (od 1969).</span><span class="refs"><a href="https://britannica.com/print/article/914270">britannica.com</a></span></li>
+        <li><span data-t="Lb2">Karajan uczył się dyrygentury w Wiedniu u Franza Schalka.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Herbert_von_Karajan">Wikipedia: Herbert von Karajan</a></span></li>
+        <li><span data-t="Lb3">Schalk był uczniem Antona Brucknera.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Franz_Schalk">Wikipedia: Franz Schalk</a></span></li>
+        <li><span data-t="Lb4">Malko doskonalił się w Monachium u Felixa Mottla (1909), ucznia Brucknera i asystenta Wagnera przy pierwszym festiwalu w Bayreuth (1876).</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Nicolai_Malko">Wikipedia: Nicolai Malko</a><a href="https://www.deutsche-biographie.de/sfz65829.html">deutsche-biographie.de</a></span></li>
+      </ul></div>
+      <div class="lane"><h3><i style="background:var(--l3)"></i><span data-t="La3">Sankt Petersburg: dyrygentura chóralna</span></h3><ul>
+        <li><span data-t="Lc1">Dyrygentury chóralnej uczyła Aleksandra Tatyana Hitrova (1940–2025), profesor Katedry Dyrygentury Chóralnej Konserwatorium i pedagog petersburskiej Szkoły Chóralnej.</span><span class="refs"><a href="https://www.conservatory.ru/people/content/skonchalas-tatyana-ivanovna-khitrova">conservatory.ru</a><a href="http://kapellanin.ru/id51">kapellanin.ru</a></span></li>
+        <li><span data-t="Lc2">Hitrova uczyła się u Awienira Michajłowa i Wiktora Fiedotowa.</span><span class="refs"><a href="https://www.belcanto.ru/15033002.html">belcanto.ru</a></span></li>
+        <li><span data-t="Lc3">Michajłow kierował Katedrą Dyrygentury Chóralnej (1962–1981), a od 1972 roku Kapelą Akademicką, do której wziął Hitrovą jako chórmistrza.</span><span class="refs"><a href="https://notes.tarakanov.net/katalog/kompozitori/a_-mihailov/">tarakanov.net</a><a href="https://www.xn--b1amahran2b.xn--p1ai/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BD%D1%81%D0%B5%D1%80%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%9D._%D0%90._%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%9A%D0%BE%D1%80%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0">хоровая википедия</a></span></li>
+        <li><span data-t="Lc4">Fiedotow, dyrygent Teatru Maryjskiego, był uczniem Ilji Musina (1963), a Musin uczniem Malki i Gauka.</span><span class="refs"><a href="https://www.conservatory.ru/esweb/fedotov-viktor-andreevich-1933-2001">conservatory.ru</a><a href="https://ilyamusin.com/">ilyamusin.com</a></span></li>
+        <li><span data-t="Lc5">Kapela sięga 1479 roku. Glinka był jej kapelmistrzem (1837–1839), a w 1883 roku dyrektorem został Bałakiriew, z Rimskim-Korsakowem jako zastępcą.</span><span class="refs"><a href="https://en.wikipedia.org/wiki/Imperial_Chapel">Wikipedia: Imperial Chapel</a><a href="https://encspb.ru/object/2804032072?lc=en">encspb.ru</a><a href="https://www.classical-music.com/composers/mily-balakirev/">classical-music.com</a><a href="https://bach-cantatas.com/Lib/Rimsky-Korsakov-Nikolai.htm">bach-cantatas.com</a></span></li>
+        <li class="end" data-t="Lc6">Tu nić się urywa: nie udało się ustalić nauczycieli Michajłowa.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band mal" id="academy" style="background:var(--bg)">
+  <div class="trail"><img src="img/baton-trail.jpg" width="1800" height="771" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <div class="ac-head">
+      <div>
+        <h2>Dmitriev <em>Academy</em></h2>
+        <p class="ac-lead" data-t="g1x">Kursy w Twoim języku. Renoma i tradycja, które nigdy nie były tak blisko.</p>
+      </div>
+      <p class="x" data-t="g2x">Dmitriev Academy to miejsce, w którym Aleksandr Dmitriev i zaproszeni zawodowi muzycy dzielą się wiedzą i doświadczeniem: w książkach, kursach i konsultacjach online. Kilkusetletnia tradycja rosyjskiej szkoły muzycznej, od chóru dzisiejszej Kapeli po klasy Konserwatorium Petersburskiego, podana w przystępnej formie dla uczniów z Zachodu.</p>
+    </div>
+
+    <div class="lin">
+      <h3 data-t="g3">Ponad pięć wieków jednej tradycji</h3>
+      <div class="bar" aria-hidden="true">
+        <span class="mk st" style="left:0"><i>1479</i></span>
+        <span class="mk" style="left:70%"><i>1862</i></span>
+        <span class="mk lo" style="left:93.1%"><i>1988</i></span>
+        <span class="mk en" style="left:100%"><i>2026</i></span>
+      </div>
+      <ol class="lg">
+        <li><b>1479</b><span data-t="g4">Chór Hospodarskich Śpiewaków Diaków, z którego wyrosła Kapela Petersburska</span></li>
+        <li><b>1862</b><span data-t="g5">Anton Rubinstein zakłada Konserwatorium Petersburskie</span></li>
+        <li><b>1988</b><span data-t="g6">Aleksandr Dmitriev rozpoczyna studia w Konserwatorium</span></li>
+        <li><b>2026</b><span data-t="g7">Dmitriev Academy otwiera tę tradycję online</span></li>
+      </ol>
+    </div>
+
+    <div class="offer">
+      <div class="of">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 11c6-3 12-3 18 0v27c-6-3-12-3-18 0zM42 11c-6-3-12-3-18 0v27c6-3 12-3 18 0z"/><path d="M10 18h10M10 22h10M10 26h10M28 18h10M28 22h10M28 26h10" stroke-width="1"/></svg>
+        <h3 data-t="o1">Książki</h3>
+        <p data-t="o2">Pierwsza seria: Les Cahiers de Saint-Pétersbourg (Zeszyty Petersburskie), metoda gry na fortepianie w kilku językach. Klasyczna rosyjska szkoła w nowym, przystępnym opracowaniu. Wkrótce na Amazonie.</p>
+      </div>
+      <div class="of">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="38" height="25" rx="3"/><path d="M20 16v11l9-5.5z"/><path d="M16 41h16M24 34v7"/></svg>
+        <h3 data-t="o3">Kursy online</h3>
+        <p data-t="o4">Fortepian, śpiew i emisja głosu, kształcenie słuchu i podstawy dyrygentury. Lekcje wideo krok po kroku, z nutami i ćwiczeniami.</p>
+      </div>
+      <div class="of">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M15 43 21 5h6l6 38z"/><path d="M12 43h24"/><path d="M24 35 32 11"/><circle cx="29.3" cy="19" r="2.4"/></svg>
+        <h3 data-t="o5">Konsultacje 1:1</h3>
+        <p data-t="o6">Indywidualne lekcje online z Aleksandrem: przygotowanie do egzaminów i przesłuchań, praca nad repertuarem, uwagi mistrza do Twojego nagrania.</p>
+      </div>
+    </div>
+
+    <div class="lower">
+      <div>
+        <h3 data-t="q0" style="font-size:32px">Czego uczy rosyjska szkoła</h3>
+        <div class="pil">
+          <div><b data-t="q1">Fundament przed efektem</b><p data-t="q2">Postawa, aparat gry i oddech budowane metodycznie, krok po kroku.</p></div>
+          <div><b data-t="q3">Śpiewający dźwięk</b><p data-t="q4">Fraza prowadzona tak, by oddychała jak w śpiewie, na fortepianie i w głosie.</p></div>
+          <div><b data-t="q5">Codzienna systematyczność</b><p data-t="q6">Ćwiczenia i etiudy ułożone w przemyślany cykl, a nie w przypadkowy zbiór.</p></div>
+          <div><b data-t="q7">Mistrz i uczeń</b><p data-t="q8">Wiedza przekazywana osobiście, z pokolenia na pokolenie. Teraz także przez ekran.</p></div>
+        </div>
+      </div>
+      <div class="cta">
+        <h3 data-t="k1">Dołącz do pierwszych uczniów</h3>
+        <p data-t="k2">Napisz, czego chcesz się uczyć. Damy znać, gdy ruszą pierwsze kursy i konsultacje.</p>
+        <p data-t="k3" style="margin-bottom:8px;font-weight:500">Lekcje i materiały w językach:</p>
+        <div class="chips"><span>Français</span><span>English</span><span>Русский</span><span>Polski</span></div>
+        <div class="btns">
+          <a class="btn gold" id="m-join" href="mailto:contact@aleksandrdmitriev.com" data-t="k4">Zapisz się na listę</a>
+          <a class="btn ghost" id="m-teach" href="mailto:contact@aleksandrdmitriev.com" data-t="k5">Jestem muzykiem i chcę uczyć</a>
+        </div>
+        <p class="mailtxt">contact@aleksandrdmitriev.com · <a href="https://dmitrievacademy.com">dmitrievacademy.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band mal" id="contact" style="background:var(--card);border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <div class="cgrid">
+      <img src="img/baton-piano.jpg" width="1500" height="837" alt="Batuta na fortepianie" data-a="pa2" loading="lazy">
+      <div class="cinfo">
+        <h2 data-t="n5">Kontakt</h2>
+        <p data-t="x1" class="cx">Zaproszenia do dyrygowania, lekcje i współpraca z Dmitriev Academy. Najprościej napisać e-mail.</p>
+        <dl>
+        <div><dt>E-mail</dt><dd><a href="mailto:contact@aleksandrdmitriev.com">contact@aleksandrdmitriev.com</a></dd></div>
+        <div><dt data-t="x2">Miejsce</dt><dd data-t="x3">Paryż, Francja</dd></div>
+        <div><dt data-t="x4">Języki</dt><dd data-t="x5">rosyjski, angielski, francuski</dd></div>
+      </dl>
+      </div>
+    </div>
+    <div class="foot"><span>© 2026 <span data-t="nm">Aleksandr Dmitriev</span></span><span>aleksandrdmitriev.com · <a href="https://dmitrievacademy.com">dmitrievacademy.com</a></span></div>
+  </div>
+</footer>
+
+<script>
+{
+const EMAIL='contact@aleksandrdmitriev.com';
+/* YouTube: wpisz identyfikatory filmów, np. {id:'AbCdEfGhIjk',t:'Bizet, Carmen, Syktywkar 2019'}; sekcja pojawi się sama */
+const VIDEOS=[];
+
+const T={
+en:{n1:`About`,n2:`Career`,n3:`Press`,n5:`Contact`,n6:`Gallery`,
+h1:`Conductor · pianist · teacher`,
+h2:`A graduate of the St Petersburg Conservatory and of Mariss Jansons's class. He has led opera houses in Russia and Turkey, recorded the music for more than twenty films, and now teaches in Paris, where he is opening Dmitriev Academy.`,
+h3:`Explore his career`,h4:`Discover Dmitriev Academy`,
+f1:`films with Tuomas Kantelinen's scores recorded under his baton`,f2:`countries where he has conducted and taught: Russia, Turkey, Finland, Romania, Italy, France`,f3:`opera houses led as chief conductor: Syktyvkar and Mersin`,f4:`teaching languages: French, English and Russian`,
+pa:`Portrait of Aleksandr Dmitriev`,
+a0:`A musician of the St Petersburg school`,
+a1:`Aleksandr Yurievich Dmitriev studied music in Leningrad. At the city's Conservatory, the oldest in Russia, he graduated in two disciplines: choral conducting with Tatyana Hitrova, chorus master of the St Petersburg Capella, and opera and symphonic conducting with Mariss Jansons, one of the great conductors of his generation.`,
+a2:`Years of work in the theatre and the recording studio followed. He was chief conductor of the opera houses in Syktyvkar and in Mersin, Turkey, conducted in Petrozavodsk, and with the Finnish composer Tuomas Kantelinen recorded the music for more than twenty films, as well as his ballet The Snow Queen with the Finnish National Opera Orchestra.`,
+a3:`He is also a pianist, accompanying singers and dancers and coaching soloists in their roles. Since 2016 he has lived in Paris, where he teaches singing and music and leads a children's choir trained in the bel canto method. He returns regularly to the stage in Syktyvkar, where his Little Mermaid earned him a laureate diploma for Best Production in 2023.`,
+c0:`From St Petersburg to Paris`,
+c1a:`Leningrad Music Teacher Training School`,c1b:`Music and teacher training.`,
+c2a:`Rimsky-Korsakov St Petersburg Conservatory`,c2b:`Choral conducting (1988–1993) and opera-symphonic conducting (1993–1996) in the classes of Tatyana Hitrova and Mariss Jansons.`,
+c3a:`Film music by Tuomas Kantelinen`,c3b:`Recordings of the music for more than twenty films in Russia and Finland, with the St Petersburg Philharmonic Orchestra, the St Petersburg Radio and Television Orchestra and the Zazerkalie theatre orchestra. Kantelinen is one of Finland's best-known film composers; he also scored Mongol, a film nominated for an Oscar.`,
+c4a:`St Petersburg Academy of Culture`,c4b:`Taught choral conducting at a school founded in 1918, today the St Petersburg State Institute of Culture, one of Russia's largest arts universities.`,
+c5a:`Musical Theatre of the Republic of Karelia`,c5b:`Conductor in Petrozavodsk, at Karelia's largest musical theatre, open since 1955.`,
+c6a:`Komi Opera, Syktyvkar`,c6b:`Chief conductor and music director of the Komi Republic Opera and Ballet Theatre, founded in 1958. His productions included Don Pasquale, Giselle and the ballet Yag-Mort, still part of the theatre's Golden Collection.`,
+c7a:`Orchestras in Russia and Europe`,c7b:`Work with the St Petersburg Radio and Television Orchestra, the Ploiești Philharmonic (Romania), the DSO Chamber Orchestra and the Antonio Vivaldi Symphony Orchestra (Italy).`,
+c8a:`Mersin Opera, Turkey`,c8b:`Chief conductor and music director of the Mersin State Opera and Ballet, one of the stages of the Turkish State Opera and Ballet, founded in 1992.`,
+c9a:`The Snow Queen in Helsinki`,c9b:`With the Finnish National Opera Orchestra he records Kantelinen's ballet Lumikuningatar, commissioned by the Finnish National Ballet. Dating back to 1911, the Finnish National Opera is the country's only professional opera company.`,
+c10b:`Choir conductor and music teacher at the Superkids school.`,
+c11a:`Paris`,c11b:`Moves to France. Since 2018 he has taught singing and music at the Teremok school, where he leads a children's choir trained in the bel canto method.`,
+c12a:`Theodorakis and Carmen`,c12b:`In January he records Mikis Theodorakis's symphonic poem Love and Death for Alexandra Gravas with the St Petersburg Philharmonic Orchestra. In April he conducts Carmen at the Syktyvkar Spring festival and coaches the soloists in French diction.`,
+c13a:`Golden Swallows festival`,c13b:`Conducts at the ballet festival in Syktyvkar and leads a creative meeting with students of the Komi Republic College of Arts.`,
+c14a:`Kantelinen's ballets at the Komi Opera`,c14b:`Musical direction of new productions of The Little Mermaid (2022) and The Snow Queen (2023). For The Little Mermaid he receives a laureate diploma in the Best Production (ballet) category.`,
+c15a:`Komi Opera`,c15b:`Conducts The Little Mermaid, Carmen and Giselle.`,
+c16a:`Chișinău and Italy`,c16b:`In April he hosts an evening in memory of Feodor Chaliapin in Chișinău. In August he teaches the Classical Choir course at the Theatre of Eternal Values summer academy.`,
+r0:`Selected repertoire`,r1:`Opera`,r3:`Rimsky-Korsakov, Mozart and Salieri`,r4:`Ballet`,r5:`Kantelinen, The Little Mermaid`,r6:`Kantelinen, The Snow Queen`,r7:`Perepelitsa, Yag-Mort`,r8:`Musical`,r9:`Glebov, The Millionairess`,r10:`Symphonic recording`,r11:`Theodorakis, Love and Death`,
+r12:`Stage works at the Komi Opera in Syktyvkar; the symphonic poem recorded with the St Petersburg Philharmonic Orchestra for singer Alexandra Gravas (2019).`,
+e0:`Orchestras he has worked with`,e1:`St Petersburg Philharmonic Orchestra`,e2:`St Petersburg Radio and Television Orchestra`,e3:`St Petersburg Governor's Orchestra`,e4:`Zazerkalie Musical Theatre Orchestra, St Petersburg`,e5:`Finnish National Opera Orchestra, Helsinki`,e6:`Ploiești Philharmonic, Romania`,e7:`DSO Chamber Orchestra, Italy`,e8:`Antonio Vivaldi Symphony Orchestra, Italy`,e9:`Opera orchestras of Syktyvkar, Mersin and Petrozavodsk`,
+s0:`On stage and behind the scenes`,s00:`Moments after performances he conducted.`,
+gc1:`After Kantelinen's The Snow Queen`,gc2:`Bizet's Carmen, with Carmen and Escamillo`,gc3:`With the ballet company after the show`,gc4:`The Snow Queen, with the soloists`,gc5:`Carmen, after the performance`,
+ga1:`Aleksandr Dmitriev with the dancer in the role of the Snow Queen`,ga2:`Aleksandr Dmitriev on stage with Carmen and Escamillo`,ga3:`Aleksandr Dmitriev with the ballet company`,ga4:`Aleksandr Dmitriev with soloists of The Snow Queen`,ga5:`Aleksandr Dmitriev with the singers after Carmen`,
+aa:`Laureate diploma awarded to Aleksandr Dmitriev, Syktyvkar 2023`,
+w1:`Laureate diploma, 11th Stepan Yermolin Republican Theatre Competition`,
+w2:`Best Production (ballet) category. Awarded to Aleksandr Dmitriev as the production's conductor “for high professionalism in creating the ballet The Little Mermaid by T. Kantelinen” at the Komi Republic Academic Opera and Ballet Theatre.`,
+w3:`Awarded by the Komi Republic Ministry of Culture and the Komi Union of Theatre Workers. Syktyvkar, 2023.`,
+p0:`What theatres and the press say`,p1:`A selection from the press and from the institutions he has worked with. Summaries are translated; the originals are linked.`,
+s1:`Region magazine, Komi Republic`,s2:`Komi Republic Opera and Ballet Theatre`,s5:`Teremok, Paris`,w4:`repertoire`,w5:`since 2018`,
+t1:`“Spanish” productions to warm up Syktyvkar Spring`,d1:`Festival preview: Carmen will be conducted by Aleksandr Dmitriev from France, invited to give the production a French character and polish the soloists' diction. The magazine traces his path from Mariss Jansons's class to Syktyvkar, Mersin and Helsinki.`,
+t2:`Festival diary: a creative meeting with Aleksandr Dmitriev`,d2:`A conversation with arts-college students about the conductor's craft, choosing musicians, rehearsals and tours. He closed by urging them to give themselves wholly to music.`,
+t3:`Conductors' Parade at the Komi Opera`,d3:`The theatre invites conductors from across Russia, Italy and France. Carmen is conducted by Aleksandr Dmitriev (France).`,
+t4:`Yag-Mort, a legendary ballet from the Golden Collection`,d4:`The playbill credits Aleksandr Dmitriev as music director. He prepared the ballet as the theatre's chief conductor.`,
+t5:`Singing and music teacher`,d5:`The Russian school in Paris presents him as an experienced teacher, conductor and pianist from St Petersburg who leads its children's choir in the bel canto method.`,
+t6:`Classical Choir at NirmalArts Academy`,d6:`A choral course based on bel canto: diaphragmatic breathing, free vocal production, intonation and hearing your own part within the ensemble.`,
+kru:`Read the original (Russian)`,kfr:`Read the original (French)`,ken:`Read the original`,v0:`Watch and listen`,
+g1x:`Courses in your language. A reputation and a tradition that have never been this close at hand.`,
+g2x:`Dmitriev Academy is where Aleksandr Dmitriev and invited professional musicians share their knowledge and experience through books, courses and online consultations. The centuries-old tradition of the Russian school of music, from the choir that became the Capella to the classrooms of the St Petersburg Conservatory, made accessible to learners in the West.`,
+g3:`More than five centuries of one tradition`,g4:`The Sovereign's Singing Clerks, the choir that grew into the St Petersburg Capella`,g5:`Anton Rubinstein founds the St Petersburg Conservatory`,g6:`Aleksandr Dmitriev begins his studies at the Conservatory`,g7:`Dmitriev Academy opens this tradition online`,
+o1:`Books`,o2:`The first series: Les Cahiers de Saint-Pétersbourg (The St Petersburg Piano Notebooks), a piano method in several languages. The classic Russian school in a fresh, accessible edition. Coming soon on Amazon.`,
+o3:`Online courses`,o4:`Piano, singing and voice, ear training and the basics of conducting. Step-by-step video lessons with scores and exercises.`,
+o5:`One-to-one consultations`,o6:`Individual online lessons with Aleksandr: preparing for exams and auditions, repertoire coaching, a master's notes on your recording.`,
+q0:`What the Russian school teaches`,q1:`Foundations before effects`,q2:`Posture, technique and breathing built methodically, step by step.`,q3:`A singing tone`,q4:`Phrasing that breathes as in song, at the piano and in the voice.`,q5:`Daily discipline`,q6:`Exercises and études arranged in a deliberate sequence, not a random collection.`,q7:`Master and pupil`,q8:`Knowledge passed on in person, from generation to generation. Now through the screen as well.`,
+k1:`Join the first students`,k2:`Tell us what you would like to learn. We will let you know when the first courses and consultations open.`,k3:`Lessons and materials in:`,k4:`Join the list`,k5:`I am a musician and want to teach`,
+x1:`Conducting invitations, lessons and collaboration with Dmitriev Academy. The simplest way is to write an email.`,x2:`Based in`,x3:`Paris, France`,x4:`Languages`,x5:`Russian, English, French`,
+L2d:`Each link in the cards below cites its sources.`,n8:`Education`,S0:`The school that shaped him`,S1:`Aleksandr trained in Leningrad, first at the Music Teacher Training School (1982–1985), then at the Conservatory. The St Petersburg school is more than a diploma: it is a chain of masters and pupils in which the craft passes from hand to hand. Aleksandr comes from three of its traditions.`,S2a:`St Petersburg Conservatory`,S2b:`Russia's first conservatory, founded in 1862 by Anton Rubinstein. Tchaikovsky was among its first graduates, Prokofiev and Shostakovich studied here, and Rimsky-Korsakov taught here; the school has borne his name since 1944.`,S2c:`Here Aleksandr graduated in choral conducting (1993) and opera-symphonic conducting (1996).`,S3a:`The Leningrad school of conducting`,S3b:`The conducting class was founded here in the 1920s by Nikolai Malko. His pupil Ilya Musin taught in it for more than sixty years, training Yuri Temirkanov, Semyon Bychkov, Vassily Sinaisky and Mariss Jansons, among many others. From this class grew what is known as the Leningrad school of conducting.`,S3c:`Aleksandr studied in the class of Mariss Jansons, then music director of the Oslo Philharmonic and later chief conductor of the Bavarian Radio Symphony Orchestra (2003–2019) and the Royal Concertgebouw Orchestra (2004–2015).`,S4a:`The Capella's choral tradition`,S4b:`The St Petersburg Capella is Russia's oldest active musical institution. Its history goes back to a choir founded in Moscow in 1479. Under Peter the Great it became the court choir and travelled with the tsar, and in 1946 a choral college was built on its foundations. In 2000 its choir received the Liliane Bettencourt Prize for choral singing.`,S4c:`Aleksandr learned choral conducting from Tatyana Hitrova, chorus master of the Capella and professor in the Conservatory's choral conducting department.`,a4:`Dmitriev Academy is the next step on that path: a place where what he learned from his own masters can reach students in their own language.`,c00:`Opera and ballet houses, recording studios, orchestras in six countries: the main milestones, from the first recordings in St Petersburg to his work in Paris today.`,pa2:`A baton resting on piano keys`,rD:`Donizetti, Don Pasquale`,rB:`Bizet, Carmen`,rA:`Adam, Giselle`,nm:`Aleksandr Dmitriev`,c3f:`Credited as conductor`,n7:`Lineage`,
+L0:`Eight generations from Haydn`,
+L1:`Who taught Aleksandr, and who taught his teachers? From his two professors, Mariss Jansons and Tatyana Hitrova, four threads run back into history, with Nikolai Malko behind both of them. The longest documented thread runs through Strauss, Liszt and Beethoven all the way to Haydn.`,
+L2a:`studies or lessons`,L2b:`assistantship or mentorship`,L2c:`Position on the axis: year of birth`,
+La0:`Vienna and Weimar`,La1:`Vienna and Bayreuth`,La2:`St Petersburg: symphonic conducting`,La3:`St Petersburg: choral conducting`,
+Lw1:`Jansons studied with Hans Swarowsky in Vienna (1969).`,Lw2:`Swarowsky studied conducting with Felix Weingartner and Richard Strauss, and theory with Schoenberg and Webern.`,Lw3:`Strauss was Hans von Bülow's assistant in Meiningen.`,Lw4:`Bülow was one of Liszt's first pupils, Weingartner one of his last (Weimar, 1883).`,Lw5:`Liszt studied in Vienna with Carl Czerny.`,Lw6:`Czerny took lessons from Beethoven (1801–1803).`,Lw7:`Beethoven studied in Vienna with Haydn (from 1792).`,
+Lp1:`Aleksandr's professor of opera and symphonic conducting was Mariss Jansons.`,Lp2:`Jansons studied in Leningrad with Nikolai Rabinovich (from 1957).`,Lp3:`Rabinovich was a pupil of Nikolai Malko and Alexander Gauk (graduated 1931).`,Lp4:`Malko, regarded as the father of Russian orchestral conducting, studied with Rimsky-Korsakov, Lyadov and Glazunov, and conducting with Nikolai Tcherepnin. Gauk also studied conducting with Tcherepnin.`,Lp5:`Tcherepnin was a pupil of Rimsky-Korsakov, who himself grew up in Mily Balakirev's circle.`,
+Lb1:`Jansons also studied with Herbert von Karajan in Salzburg (from 1969).`,Lb2:`Karajan studied conducting in Vienna with Franz Schalk.`,Lb3:`Schalk was a pupil of Anton Bruckner.`,Lb4:`Malko trained in Munich with Felix Mottl (1909), a Bruckner pupil who assisted Wagner at the first Bayreuth Festival (1876).`,
+Lc1:`Aleksandr's choral conducting teacher was Tatyana Hitrova (1940–2025), professor in the Conservatory's choral conducting department and teacher at the St Petersburg Choral College.`,Lc2:`Hitrova studied with Avenir Mikhailov and Viktor Fedotov.`,Lc3:`Mikhailov headed the choral conducting department (1962–1981) and, from 1972, the Academic Capella, where he brought in Hitrova as chorus master.`,Lc4:`Fedotov, a Mariinsky conductor, was a pupil of Ilya Musin (1963), and Musin a pupil of Malko and Gauk.`,Lc5:`The Capella dates back to 1479. Glinka was its Kapellmeister (1837–1839), and in 1883 Balakirev became its director, with Rimsky-Korsakov as his assistant.`,Lc6:`Here the thread breaks off: Mikhailov's own teachers could not be traced.`,
+mj:`Dmitriev Academy: first students list`,mt:`Dmitriev Academy: I want to teach`},
+fr:{n1:`L'artiste`,n2:`Parcours`,n3:`Presse`,n5:`Contact`,n6:`Galerie`,
+h1:`Chef d'orchestre · pianiste · pédagogue`,
+h2:`Formé au Conservatoire de Saint-Pétersbourg, dans la classe de Mariss Jansons. Il a dirigé des maisons d'opéra en Russie et en Turquie, enregistré la musique de plus de vingt films, et enseigne aujourd'hui à Paris, où il fonde la Dmitriev Academy.`,
+h3:`Découvrir son parcours`,h4:`Découvrir la Dmitriev Academy`,
+f1:`films dont il a enregistré la musique de Tuomas Kantelinen`,f2:`pays où il a dirigé et enseigné : Russie, Turquie, Finlande, Roumanie, Italie, France`,f3:`maisons d'opéra dirigées comme chef principal : Syktyvkar et Mersin`,f4:`langues d'enseignement : français, anglais et russe`,
+pa:`Portrait d'Aleksandr Dmitriev`,
+a0:`Un musicien de l'école de Saint-Pétersbourg`,
+a1:`Aleksandr Iourievitch Dmitriev a étudié la musique à Léningrad. Au Conservatoire de la ville, le plus ancien de Russie, il obtient deux diplômes : la direction chorale auprès de Tatyana Hitrova, chef de chœur de la Chapelle de Saint-Pétersbourg, puis la direction d'opéra et symphonique auprès de Mariss Jansons, l'un des grands chefs de sa génération.`,
+a2:`Suivent des années de théâtre et de studio. Chef principal des opéras de Syktyvkar et de Mersin, en Turquie, il dirige aussi à Petrozavodsk et enregistre avec le compositeur finlandais Tuomas Kantelinen la musique de plus de vingt films, ainsi que son ballet La Reine des neiges avec l'orchestre de l'Opéra national de Finlande.`,
+a3:`Pianiste, il accompagne chanteurs et danseurs et prépare les solistes à leurs rôles comme chef de chant. Installé à Paris depuis 2016, il y enseigne le chant et la musique et dirige une chorale d'enfants formée à la méthode du bel canto. Il revient régulièrement diriger à Syktyvkar, où sa Petite Sirène lui a valu en 2023 un diplôme de lauréat dans la catégorie « Meilleur spectacle ».`,
+c0:`De Saint-Pétersbourg à Paris`,
+c1a:`École normale de musique de Léningrad`,c1b:`Formation musicale et pédagogique.`,
+c2a:`Conservatoire Rimski-Korsakov de Saint-Pétersbourg`,c2b:`Direction chorale (1988–1993) puis direction d'opéra et symphonique (1993–1996), dans les classes de Tatyana Hitrova et de Mariss Jansons.`,
+c3a:`Musiques de film de Tuomas Kantelinen`,c3b:`Enregistrement de la musique de plus de vingt films en Russie et en Finlande, avec l'Orchestre philharmonique de Saint-Pétersbourg, l'Orchestre de la radio-télévision de Saint-Pétersbourg et l'orchestre du théâtre Zazerkalié. Kantelinen, l'un des compositeurs de cinéma finlandais les plus connus, a aussi signé la musique de Mongol, film nommé aux Oscars.`,
+c4a:`Académie de la culture de Saint-Pétersbourg`,c4b:`Enseigne la direction chorale dans un établissement fondé en 1918, aujourd'hui l'Institut d'État de la culture de Saint-Pétersbourg, l'une des plus grandes universités artistiques de Russie.`,
+c5a:`Théâtre musical de la République de Carélie`,c5b:`Chef à Petrozavodsk, au plus grand théâtre musical de Carélie, ouvert en 1955.`,
+c6a:`Opéra des Komis, Syktyvkar`,c6b:`Chef principal et directeur musical du Théâtre d'opéra et de ballet de la République des Komis, fondé en 1958. Il y monte notamment Don Pasquale, Giselle et le ballet Yag-Mort, toujours inscrit à la « Collection d'or » du théâtre.`,
+c7a:`Orchestres en Russie et en Europe`,c7b:`Collaborations avec l'Orchestre de la radio-télévision de Saint-Pétersbourg, la Philharmonie de Ploiești (Roumanie), l'Orchestre de chambre DSO et l'Orchestre symphonique Antonio Vivaldi (Italie).`,
+c8a:`Opéra de Mersin, Turquie`,c8b:`Chef principal et directeur musical de l'Opéra et Ballet d'État de Mersin, l'une des scènes de l'Opéra et Ballet d'État turc, fondée en 1992.`,
+c9a:`La Reine des neiges à Helsinki`,c9b:`Avec l'orchestre de l'Opéra national de Finlande, il enregistre le ballet Lumikuningatar de Kantelinen, commande du Ballet national de Finlande. Né en 1911, l'Opéra national de Finlande est la seule compagnie lyrique professionnelle du pays.`,
+c10b:`Chef de chœur et professeur de musique à l'école Superkids.`,
+c11a:`Paris`,c11b:`S'installe en France. Depuis 2018, il enseigne le chant et la musique à l'école Teremok, où il dirige une chorale d'enfants formée au bel canto.`,
+c12a:`Theodorakis et Carmen`,c12b:`En janvier, il enregistre le poème symphonique L'Amour et la Mort de Mikis Theodorakis pour Alexandra Gravas avec l'Orchestre philharmonique de Saint-Pétersbourg. En avril, il dirige Carmen au festival Printemps de Syktyvkar et travaille la diction française avec les solistes.`,
+c13a:`Festival « Les Hirondelles d'or »`,c13b:`Dirige au festival de ballet de Syktyvkar et anime une rencontre avec les étudiants du Collège des arts de la République des Komis.`,
+c14a:`Les ballets de Kantelinen à l'Opéra des Komis`,c14b:`Direction musicale des nouvelles productions de La Petite Sirène (2022) et de La Reine des neiges (2023). Pour La Petite Sirène, il reçoit un diplôme de lauréat dans la catégorie « Meilleur spectacle » (ballet).`,
+c15a:`Opéra des Komis`,c15b:`Dirige La Petite Sirène, Carmen et Giselle.`,
+c16a:`Chișinău et Italie`,c16b:`En avril, il anime à Chișinău une soirée à la mémoire de Fiodor Chaliapine. En août, il enseigne le cours Classical Choir à l'académie d'été du Theatre of Eternal Values.`,
+r0:`Répertoire choisi`,r1:`Opéra`,r3:`Rimski-Korsakov, Mozart et Salieri`,r4:`Ballet`,r5:`Kantelinen, La Petite Sirène`,r6:`Kantelinen, La Reine des neiges`,r7:`Perepelitsa, Yag-Mort`,r8:`Comédie musicale`,r9:`Glebov, La Millionnaire`,r10:`Enregistrement symphonique`,r11:`Theodorakis, L'Amour et la Mort`,
+r12:`Œuvres scéniques à l'Opéra des Komis, à Syktyvkar ; poème symphonique enregistré avec l'Orchestre philharmonique de Saint-Pétersbourg pour la chanteuse Alexandra Gravas (2019).`,
+e0:`Orchestres avec lesquels il a travaillé`,e1:`Orchestre philharmonique de Saint-Pétersbourg`,e2:`Orchestre de la radio-télévision de Saint-Pétersbourg`,e3:`Orchestre du Gouverneur de Saint-Pétersbourg`,e4:`Orchestre du théâtre musical Zazerkalié, Saint-Pétersbourg`,e5:`Orchestre de l'Opéra national de Finlande, Helsinki`,e6:`Philharmonie de Ploiești, Roumanie`,e7:`Orchestre de chambre DSO, Italie`,e8:`Orchestre symphonique Antonio Vivaldi, Italie`,e9:`Orchestres des opéras de Syktyvkar, Mersin et Petrozavodsk`,
+s0:`Sur scène et en coulisses`,s00:`Instants après les représentations qu'il a dirigées.`,
+gc1:`Après La Reine des neiges de Kantelinen`,gc2:`Carmen de Bizet, avec Carmen et Escamillo`,gc3:`Avec le corps de ballet après le spectacle`,gc4:`La Reine des neiges, avec les solistes`,gc5:`Carmen, après la représentation`,
+ga1:`Aleksandr Dmitriev avec la danseuse dans le rôle de la Reine des neiges`,ga2:`Aleksandr Dmitriev sur scène avec Carmen et Escamillo`,ga3:`Aleksandr Dmitriev avec le corps de ballet`,ga4:`Aleksandr Dmitriev avec les solistes de La Reine des neiges`,ga5:`Aleksandr Dmitriev avec les chanteuses après Carmen`,
+aa:`Diplôme de lauréat décerné à Aleksandr Dmitriev, Syktyvkar 2023`,
+w1:`Diplôme de lauréat, XIe concours théâtral républicain Stepan Iermoline`,
+w2:`Catégorie « Meilleur spectacle » (ballet). Décerné à Aleksandr Dmitriev, chef de la production, « pour son haut professionnalisme dans la création du ballet La Petite Sirène de T. Kantelinen » au Théâtre académique d'opéra et de ballet de la République des Komis.`,
+w3:`Décerné par le ministère de la Culture et l'Union des professionnels du théâtre de la République des Komis. Syktyvkar, 2023.`,
+p0:`Ce qu'en disent la presse et les théâtres`,p1:`Une sélection d'articles et de pages des institutions avec lesquelles il a travaillé. Résumés traduits, originaux en lien.`,
+s1:`Magazine « Region », République des Komis`,s2:`Théâtre d'opéra et de ballet des Komis`,s5:`Teremok, Paris`,w4:`répertoire`,w5:`depuis 2018`,
+t1:`Des spectacles « espagnols » pour réchauffer le Printemps de Syktyvkar`,d1:`Annonce du festival : Carmen sera dirigée par Aleksandr Dmitriev, venu de France pour donner au spectacle un caractère français et peaufiner la diction des solistes. Le magazine retrace son parcours, de la classe de Mariss Jansons à Syktyvkar, Mersin et Helsinki.`,
+t2:`Journal du festival : rencontre avec Aleksandr Dmitriev`,d2:`Un échange avec les étudiants du Collège des arts sur le métier de chef, le choix des musiciens, les répétitions et les tournées. Il les a invités à se donner entièrement à la musique.`,
+t3:`La Parade des chefs à l'Opéra des Komis`,d3:`Le théâtre invite des chefs de toute la Russie, d'Italie et de France. Carmen est dirigée par Aleksandr Dmitriev (France).`,
+t4:`Yag-Mort, ballet légendaire de la « Collection d'or »`,d4:`L'affiche crédite Aleksandr Dmitriev comme directeur musical. Il a préparé ce ballet en tant que chef principal du théâtre.`,
+t5:`Professeur de chant et de musique`,d5:`L'école russe de Paris le présente comme un pédagogue expérimenté, chef et pianiste de Saint-Pétersbourg, qui dirige sa chorale d'enfants selon la méthode du bel canto.`,
+t6:`Classical Choir à la NirmalArts Academy`,d6:`Un cours de chant choral fondé sur le bel canto : respiration diaphragmatique, émission libre, justesse et écoute de sa voix au sein de l'ensemble.`,
+kru:`Lire l'original (en russe)`,kfr:`Lire l'original`,ken:`Lire l'original (en anglais)`,v0:`Regarder et écouter`,
+g1x:`Des cours dans votre langue. Un prestige et une tradition qui n'ont jamais été aussi proches.`,
+g2x:`La Dmitriev Academy est le lieu où Aleksandr Dmitriev et des musiciens professionnels invités partagent leur savoir et leur expérience : livres, cours et consultations en ligne. La tradition plusieurs fois centenaire de l'école russe, du chœur devenu la Chapelle aux classes du Conservatoire de Saint-Pétersbourg, rendue accessible aux élèves d'Occident.`,
+g3:`Plus de cinq siècles d'une même tradition`,g4:`Le chœur des Chantres du Souverain, devenu la Chapelle de Saint-Pétersbourg`,g5:`Anton Rubinstein fonde le Conservatoire de Saint-Pétersbourg`,g6:`Aleksandr Dmitriev entre au Conservatoire`,g7:`La Dmitriev Academy ouvre cette tradition en ligne`,
+o1:`Livres`,o2:`Première série : Les Cahiers de Saint-Pétersbourg, une méthode de piano en plusieurs langues. L'école russe classique dans une édition nouvelle et accessible. Bientôt sur Amazon.`,
+o3:`Cours en ligne`,o4:`Piano, chant et technique vocale, formation de l'oreille et bases de la direction. Des leçons vidéo pas à pas, avec partitions et exercices.`,
+o5:`Consultations individuelles`,o6:`Leçons individuelles en ligne avec Aleksandr : préparation aux examens et auditions, travail du répertoire, conseils d'un maître sur votre enregistrement.`,
+q0:`Ce qu'enseigne l'école russe`,q1:`Les fondations avant l'effet`,q2:`Posture, technique et respiration construites avec méthode, pas à pas.`,q3:`Un son qui chante`,q4:`Une phrase qui respire comme le chant, au piano comme à la voix.`,q5:`Une discipline quotidienne`,q6:`Exercices et études organisés en un parcours réfléchi, et non en recueil au hasard.`,q7:`Le maître et l'élève`,q8:`Un savoir transmis de personne à personne, de génération en génération. Désormais aussi à l'écran.`,
+k1:`Rejoignez les premiers élèves`,k2:`Dites-nous ce que vous souhaitez apprendre. Nous vous préviendrons à l'ouverture des premiers cours et consultations.`,k3:`Leçons et supports en :`,k4:`S'inscrire sur la liste`,k5:`Je suis musicien et je veux enseigner`,
+x1:`Invitations à diriger, cours et collaborations avec la Dmitriev Academy : le plus simple est d'écrire un e-mail.`,x2:`Basé à`,x3:`Paris, France`,x4:`Langues`,x5:`russe, anglais, français`,
+L2d:`Chaque maillon des fiches ci-dessous indique ses sources.`,n8:`Formation`,S0:`L'école qui l'a formé`,S1:`Aleksandr se forme à Léningrad, d'abord à l'École normale de musique (1982–1985), puis au Conservatoire. L'école de Saint-Pétersbourg est plus qu'un diplôme : c'est une chaîne de maîtres et d'élèves où le métier se transmet de main en main. Aleksandr est issu de trois de ses traditions.`,S2a:`Conservatoire de Saint-Pétersbourg`,S2b:`Premier conservatoire de Russie, fondé en 1862 par Anton Rubinstein. Tchaïkovski fut l'un de ses premiers diplômés, Prokofiev et Chostakovitch y ont étudié, et Rimski-Korsakov y a enseigné ; l'établissement porte son nom depuis 1944.`,S2c:`Aleksandr y obtient ses diplômes de direction chorale (1993) et de direction d'opéra et symphonique (1996).`,S3a:`L'école de direction de Léningrad`,S3b:`La classe de direction y est fondée dans les années 1920 par Nikolaï Malko. Son élève Ilya Musin y enseigne pendant plus de soixante ans et forme notamment Iouri Temirkanov, Semyon Bychkov, Vassili Sinaïski et Mariss Jansons. De cette classe est née ce que l'on appelle l'école de direction de Léningrad.`,S3c:`Aleksandr étudie dans la classe de Mariss Jansons, alors directeur musical de l'Orchestre philharmonique d'Oslo, puis chef principal de l'Orchestre symphonique de la Radio bavaroise (2003–2019) et de l'Orchestre royal du Concertgebouw (2004–2015).`,S4a:`La tradition chorale de la Chapelle`,S4b:`La Chapelle de Saint-Pétersbourg est la plus ancienne institution musicale encore active en Russie. Son histoire remonte à un chœur fondé à Moscou en 1479. Sous Pierre le Grand, il devint le chœur de la cour et accompagnait le tsar ; en 1946, un collège choral fut créé sur ses bases. En 2000, son chœur a reçu le prix Liliane Bettencourt pour le chant choral.`,S4c:`Aleksandr apprend la direction chorale auprès de Tatyana Hitrova, chef de chœur de la Chapelle et professeure au département de direction chorale du Conservatoire.`,a4:`La Dmitriev Academy en est la suite logique : un lieu où ce qu'il a appris de ses maîtres parvient aux élèves dans leur propre langue.`,c00:`Maisons d'opéra et de ballet, studios d'enregistrement, orchestres dans six pays : les grandes étapes, des premiers enregistrements à Saint-Pétersbourg au travail d'aujourd'hui à Paris.`,pa2:`Une baguette posée sur un clavier`,rD:`Donizetti, Don Pasquale`,rB:`Bizet, Carmen`,rA:`Adam, Giselle`,nm:`Aleksandr Dmitriev`,c3f:`Crédité comme chef d'orchestre`,n7:`Lignée`,
+L0:`Huit générations depuis Haydn`,
+L1:`Qui a formé Aleksandr, et qui a formé ses maîtres ? De ses deux professeurs, Mariss Jansons et Tatyana Hitrova, quatre fils remontent l'histoire, avec Nikolaï Malko derrière l'un comme l'autre. Le plus long fil documenté passe par Strauss, Liszt et Beethoven jusqu'à Haydn.`,
+L2a:`études ou leçons`,L2b:`assistanat ou mentorat`,L2c:`Position sur l'axe : année de naissance`,
+La0:`Vienne et Weimar`,La1:`Vienne et Bayreuth`,La2:`Saint-Pétersbourg : direction symphonique`,La3:`Saint-Pétersbourg : direction chorale`,
+Lw1:`Jansons étudie à Vienne avec Hans Swarowsky (1969).`,Lw2:`Swarowsky étudie la direction avec Felix Weingartner et Richard Strauss, la théorie avec Schoenberg et Webern.`,Lw3:`Strauss est l'assistant de Hans von Bülow à Meiningen.`,Lw4:`Bülow fut l'un des premiers élèves de Liszt, Weingartner l'un des derniers (Weimar, 1883).`,Lw5:`Liszt étudie à Vienne avec Carl Czerny.`,Lw6:`Czerny prend des leçons avec Beethoven (1801–1803).`,Lw7:`Beethoven étudie à Vienne avec Haydn (dès 1792).`,
+Lp1:`Le professeur de direction d'opéra et symphonique d'Aleksandr fut Mariss Jansons.`,Lp2:`Jansons étudie à Léningrad avec Nikolaï Rabinovitch (dès 1957).`,Lp3:`Rabinovitch fut l'élève de Nikolaï Malko et d'Alexandre Gauk (diplômé en 1931).`,Lp4:`Malko, considéré comme le père de la direction d'orchestre russe, étudie avec Rimski-Korsakov, Liadov et Glazounov, et la direction avec Nikolaï Tcherepnine. Gauk étudie aussi la direction avec Tcherepnine.`,Lp5:`Tcherepnine fut l'élève de Rimski-Korsakov, lui-même formé dans le cercle de Mili Balakirev.`,
+Lb1:`Jansons étudie aussi avec Herbert von Karajan à Salzbourg (dès 1969).`,Lb2:`Karajan étudie la direction à Vienne avec Franz Schalk.`,Lb3:`Schalk fut l'élève d'Anton Bruckner.`,Lb4:`Malko se perfectionne à Munich avec Felix Mottl (1909), élève de Bruckner et assistant de Wagner au premier festival de Bayreuth (1876).`,
+Lc1:`Aleksandr apprend la direction chorale avec Tatyana Hitrova (1940–2025), professeure au département de direction chorale du Conservatoire et au Collège choral de Saint-Pétersbourg.`,Lc2:`Hitrova étudie avec Avenir Mikhaïlov et Viktor Fedotov.`,Lc3:`Mikhaïlov dirige le département de direction chorale (1962–1981) puis, dès 1972, la Chapelle académique, où il engage Hitrova comme chef de chœur.`,Lc4:`Fedotov, chef au Théâtre Mariinsky, fut l'élève d'Ilya Musin (1963), lui-même élève de Malko et de Gauk.`,Lc5:`La Chapelle remonte à 1479. Glinka en fut le maître de chapelle (1837–1839) ; en 1883, Balakirev en prit la direction, avec Rimski-Korsakov pour adjoint.`,Lc6:`Ici le fil s'interrompt : les professeurs de Mikhaïlov restent introuvables.`,
+mj:`Dmitriev Academy : liste des premiers élèves`,mt:`Dmitriev Academy : je souhaite enseigner`},
+ru:{n1:`Об артисте`,
+n2:`Карьера`,
+n3:`Пресса`,
+n5:`Контакты`,
+n6:`Галерея`,
+c3f:`В титрах как дирижёр`,n7:`Родословная`,
+n8:`Образование`,
+nm:`Александр Дмитриев`,
+h1:`Дирижёр · пианист · педагог`,
+h2:`Выпускник Санкт-Петербургской консерватории, класс Мариса Янсонса. Был главным дирижёром оперных театров в России и Турции, записал музыку более чем к двадцати фильмам, а сегодня преподаёт в Париже и открывает Dmitriev Academy.`,
+h3:`Узнать о карьере`,
+h4:`О Dmitriev Academy`,
+f1:`фильмов с музыкой Туомаса Кантелинена, записанной под его управлением`,
+f2:`стран, где он дирижировал и преподавал: Россия, Турция, Финляндия, Румыния, Италия, Франция`,
+f3:`оперных театра, где он был главным дирижёром: Сыктывкар и Мерсин`,
+f4:`языка занятий: французский, английский и русский`,
+pa:`Портрет Александра Дмитриева`,
+a0:`Музыкант петербургской школы`,
+a1:`Александр Юрьевич Дмитриев учился музыке в Ленинграде. В Ленинградской консерватории, старейшей в России, он получил две специальности: хоровое дирижирование в классе Татьяны Хитровой, хормейстера Петербургской капеллы, и оперно-симфоническое дирижирование в классе Мариса Янсонса, одного из крупнейших дирижёров своего поколения.`,
+a2:`Затем были годы работы в театре и в студии звукозаписи. Он был главным дирижёром оперных театров в Сыктывкаре и в турецком Мерсине, дирижировал в Петрозаводске, а вместе с финским композитором Туомасом Кантелиненом записал музыку более чем к двадцати фильмам и его балет «Снежная королева» с оркестром Финской национальной оперы.`,
+a3:`Он также пианист: аккомпанирует певцам и танцовщикам, а как концертмейстер готовит солистов к партиям. С 2016 года живёт в Париже, преподаёт пение и музыку и руководит детским хором, который занимается по методу бельканто. Регулярно возвращается за пульт в Сыктывкаре: за «Русалочку» он получил там в 2023 году диплом лауреата в номинации «Лучший спектакль».`,
+a4:`Dmitriev Academy — следующий шаг на этом пути: место, где то, чему он научился у своих мастеров, дойдёт до учеников на их родном языке.`,
+c0:`От Санкт-Петербурга до Парижа`,
+c00:`Оперные и балетные театры, студии звукозаписи, оркестры в шести странах. Главные этапы: от первых записей в Санкт-Петербурге до сегодняшней работы в Париже.`,
+c3a:`Музыка к фильмам Туомаса Кантелинена`,
+c3b:`Запись музыки более чем к двадцати фильмам в России и Финляндии с оркестром Санкт-Петербургской филармонии, оркестром Петербургского радио и телевидения и оркестром театра «Зазеркалье». Кантелинен — один из самых известных финских кинокомпозиторов; он написал и музыку к «Монголу», фильму, номинированному на «Оскар».`,
+c4a:`Академия культуры, Санкт-Петербург`,
+c4b:`Преподавал хоровое дирижирование в вузе, основанном в 1918 году, — ныне Санкт-Петербургском государственном институте культуры, одном из крупнейших творческих вузов России.`,
+c5a:`Музыкальный театр Республики Карелия`,
+c5b:`Дирижёр в Петрозаводске, в крупнейшем музыкальном театре Карелии, открытом в 1955 году.`,
+c6a:`Опера Коми, Сыктывкар`,
+c6b:`Главный дирижёр и музыкальный руководитель Театра оперы и балета Республики Коми, основанного в 1958 году. Среди его постановок — «Дон Паскуале», «Жизель» и балет «Яг-Морт», который до сих пор входит в «Золотую коллекцию» театра.`,
+c7a:`Оркестры России и Европы`,
+c7b:`Работа с оркестром Петербургского радио и телевидения, Филармонией Плоешти (Румыния), камерным оркестром DSO и Симфоническим оркестром имени Антонио Вивальди (Италия).`,
+c8a:`Опера Мерсина, Турция`,
+c8b:`Главный дирижёр и музыкальный руководитель Государственного театра оперы и балета Мерсина, одной из сцен Государственной оперы и балета Турции, открытого в 1992 году.`,
+c9a:`«Снежная королева» в Хельсинки`,
+c9b:`С оркестром Финской национальной оперы записывает балет Кантелинена Lumikuningatar («Снежная королева»), заказанный Финским национальным балетом. Финская национальная опера, ведущая историю с 1911 года, — единственный профессиональный оперный театр Финляндии.`,
+c10b:`Хормейстер и учитель музыки в школе Superkids.`,
+c11a:`Париж`,
+c11b:`Переезд во Францию. С 2018 года преподаёт пение и музыку в школе «Теремок», где руководит детским хором, который занимается по методу бельканто.`,
+c12a:`Теодоракис и «Кармен»`,
+c12b:`В январе записывает с оркестром Санкт-Петербургской филармонии симфоническую поэму Микиса Теодоракиса «Любовь и смерть» для Александры Гравас. В апреле дирижирует «Кармен» на фестивале «Сыктывкарская весна» и работает с солистами над французским произношением.`,
+c13a:`Фестиваль «Золотые ласточки»`,
+c13b:`Дирижирует на балетном фестивале в Сыктывкаре и проводит творческую встречу со студентами Колледжа искусств Республики Коми.`,
+c14a:`Балеты Кантелинена в Опере Коми`,
+c14b:`Музыкальное руководство новыми постановками «Русалочки» (2022) и «Снежной королевы» (2023). За «Русалочку» получает диплом лауреата в номинации «Лучший спектакль» (балет).`,
+c15a:`Опера Коми`,
+c15b:`Дирижирует «Русалочкой», «Кармен» и «Жизелью».`,
+c16a:`Кишинёв и Италия`,
+c16b:`В апреле проводит вечер памяти Фёдора Шаляпина в Кишинёве. В августе преподаёт на курсе Classical Choir в летней академии Theatre of Eternal Values.`,
+r0:`Избранный репертуар`,
+r1:`Опера`,
+rD:`Доницетти, «Дон Паскуале»`,
+r3:`Римский-Корсаков, «Моцарт и Сальери»`,
+rB:`Бизе, «Кармен»`,
+r4:`Балет`,
+rA:`Адам, «Жизель»`,
+r5:`Кантелинен, «Русалочка»`,
+r6:`Кантелинен, «Снежная королева»`,
+r7:`Перепелица, «Яг-Морт»`,
+r8:`Мюзикл`,
+r9:`Глебов, «Миллионерка»`,
+r10:`Симфоническая запись`,
+r11:`Теодоракис, «Любовь и смерть»`,
+r12:`Спектакли в Опере Коми в Сыктывкаре; симфоническая поэма записана с оркестром Санкт-Петербургской филармонии для Александры Гравас (2019).`,
+e0:`Оркестры, с которыми он работал`,
+e1:`Оркестр Санкт-Петербургской филармонии`,
+e2:`Оркестр Петербургского радио и телевидения`,
+e3:`Губернаторский оркестр Санкт-Петербурга`,
+e4:`Оркестр музыкального театра «Зазеркалье», Санкт-Петербург`,
+e5:`Оркестр Финской национальной оперы, Хельсинки`,
+e6:`Филармония Плоешти, Румыния`,
+e7:`Камерный оркестр DSO, Италия`,
+e8:`Симфонический оркестр имени Антонио Вивальди, Италия`,
+e9:`Оркестры оперных театров Сыктывкара, Мерсина и Петрозаводска`,
+s0:`На сцене и за кулисами`,
+s00:`Мгновения после спектаклей, которыми он дирижировал.`,
+gc1:`После «Снежной королевы» Кантелинена`,
+gc2:`«Кармен» Бизе: с Кармен и Эскамильо`,
+gc3:`С балетной труппой после спектакля`,
+gc4:`«Снежная королева»: с солистами`,
+gc5:`«Кармен»: после спектакля`,
+ga1:`Александр Дмитриев с танцовщицей в партии Снежной королевы`,
+ga2:`Александр Дмитриев на сцене с Кармен и Эскамильо`,
+ga3:`Александр Дмитриев с балетной труппой`,
+ga4:`Александр Дмитриев с солистами «Снежной королевы»`,
+ga5:`Александр Дмитриев с солистами после «Кармен»`,
+aa:`Диплом лауреата, вручённый Александру Дмитриеву, Сыктывкар, 2023`,
+w1:`Диплом лауреата XI Республиканского театрального конкурса имени Степана Ермолина`,
+w2:`Номинация «Лучший спектакль» (балет). Вручён Александру Юрьевичу Дмитриеву, дирижёру-постановщику, «за высокий профессионализм в создании балета „Русалочка“ Т. Кантелинена» в Академическом театре оперы и балета Республики Коми.`,
+w3:`Диплом подписали министр культуры и архивного дела Республики Коми и председатель Союза театральных деятелей Республики Коми. Сыктывкар, 2023.`,
+p0:`Что пишут театры и пресса`,
+p1:`Подборка публикаций прессы и материалов учреждений, с которыми он работал. Ниже краткое изложение, оригиналы — по ссылкам.`,
+s1:`Журнал «Регион», Республика Коми`,
+s2:`Театр оперы и балета Республики Коми`,
+s5:`«Теремок», Париж`,
+w4:`репертуар`,
+w5:`с 2018 года`,
+t1:`Тепла «Сыктывкарской весне-2019» добавят «испанские» спектакли с приглашёнными исполнителями`,
+d1:`Анонс фестиваля: «Кармен» продирижирует Александр Дмитриев из Франции, приглашённый, чтобы придать спектаклю французский характер и отточить произношение солистов. Журнал напоминает его путь от класса Мариса Янсонса до Сыктывкара, Мерсина и Хельсинки.`,
+t2:`Дневник фестиваля. Творческая встреча с Александром Дмитриевым`,
+d2:`Разговор со студентами Колледжа искусств о профессии дирижёра, подборе музыкантов, репетициях и гастролях. В конце он призвал молодых музыкантов отдавать себя музыке без остатка.`,
+t3:`Парад дирижёров в Академическом театре оперы и балета Республики Коми`,
+d3:`Театр приглашает дирижёров со всей России, из Италии и Франции. Оперой «Кармен» дирижирует Александр Дмитриев (Франция).`,
+t4:`«Яг-Морт», легендарный балет из «Золотой коллекции»`,
+d4:`В афише спектакля Александр Дмитриев указан как музыкальный руководитель. Балет он готовил как главный дирижёр театра.`,
+t5:`Педагог по пению и музыке`,
+d5:`Русская школа в Париже представляет его как опытного педагога, дирижёра и пианиста из Санкт-Петербурга, который ведёт детский хор по методу бельканто.`,
+t6:`Classical Choir в NirmalArts Academy`,
+d6:`Курс хорового пения на основе бельканто: диафрагмальное дыхание, свободное звукоизвлечение, интонация и умение слышать свой голос в ансамбле.`,
+kru:`Читать оригинал`,
+kfr:`Читать оригинал (на французском)`,
+ken:`Читать оригинал (на английском)`,
+v0:`Слушать и смотреть`,
+g1x:`Курсы на вашем языке. Престиж и традиция, которые ещё никогда не были так близко.`,
+g2x:`Dmitriev Academy — место, где Александр Дмитриев и приглашённые профессиональные музыканты делятся знаниями и опытом в книгах, курсах и онлайн-консультациях. Многовековая традиция русской музыкальной школы, от хора, ставшего Капеллой, до классов Петербургской консерватории, в доступной форме для учеников на Западе.`,
+g3:`Более пяти веков одной традиции`,
+g4:`Хор государевых певчих дьяков, из которого выросла Петербургская капелла`,
+g5:`Антон Рубинштейн основывает Петербургскую консерваторию`,
+g6:`Александр Дмитриев поступает в консерваторию`,
+g7:`Dmitriev Academy открывает эту традицию онлайн`,
+o1:`Книги`,
+o2:`Первая серия: Les Cahiers de Saint-Pétersbourg («Петербургские тетради»), фортепианная методика на нескольких языках. Классическая русская школа в новом, доступном изложении. Скоро на Amazon.`,
+o3:`Онлайн-курсы`,
+o4:`Фортепиано, пение и постановка голоса, сольфеджио и основы дирижирования. Пошаговые видеоуроки с нотами и упражнениями.`,
+o5:`Консультации один на один`,
+o6:`Индивидуальные онлайн-занятия с Александром: подготовка к экзаменам и прослушиваниям, работа над репертуаром, замечания мастера к вашей записи.`,
+q0:`Чему учит русская школа`,
+q1:`Фундамент прежде эффекта`,
+q2:`Посадка, игровой аппарат и дыхание выстраиваются методично, шаг за шагом.`,
+q3:`Поющий звук`,
+q4:`Фраза, которая дышит, как в пении, — за фортепиано и в голосе.`,
+q5:`Ежедневная системность`,
+q6:`Упражнения и этюды выстроены в продуманный цикл, а не в случайный сборник.`,
+q7:`Мастер и ученик`,
+q8:`Знание, передаваемое лично, из поколения в поколение. Теперь и через экран.`,
+k1:`Станьте одним из первых учеников`,
+k2:`Напишите, чему хотите научиться. Мы сообщим, когда начнутся первые курсы и консультации.`,
+k3:`Занятия и материалы на языках:`,
+k4:`Записаться в список`,
+k5:`Я музыкант и хочу преподавать`,
+x1:`Приглашения дирижировать, уроки и сотрудничество с Dmitriev Academy. Проще всего написать письмо.`,
+x2:`Город`,
+x3:`Париж, Франция`,
+x4:`Языки`,
+x5:`русский, английский, французский`,
+L2d:`Под каждым звеном в карточках ниже указаны источники.`,
+S0:`Школа, которая его сформировала`,
+S1:`Александр учился в Ленинграде: сначала в Музыкально-педагогическом училище (1982–1985), затем в консерватории. Петербургская школа — это больше, чем диплом: это цепь мастеров и учеников, в которой ремесло передаётся из рук в руки. Александр вышел из трёх её традиций.`,
+S2a:`Санкт-Петербургская консерватория`,
+S2b:`Первая консерватория России, основанная в 1862 году Антоном Рубинштейном. Среди её первых выпускников был Чайковский, здесь учились Прокофьев и Шостакович, преподавал Римский-Корсаков, чьё имя консерватория носит с 1944 года.`,
+S2c:`Здесь Александр окончил хоровое дирижирование (1993) и оперно-симфоническое дирижирование (1996).`,
+S3a:`Ленинградская дирижёрская школа`,
+S3b:`Дирижёрский класс основал здесь в 1920-е годы Николай Малько. Его ученик Илья Мусин преподавал в нём более шестидесяти лет и воспитал, среди многих других, Юрия Темирканова, Семёна Бычкова, Василия Синайского и Мариса Янсонса. Из этого класса выросла так называемая ленинградская дирижёрская школа.`,
+S3c:`Александр учился в классе Мариса Янсонса, тогда главного дирижёра Филармонического оркестра Осло, позже — Симфонического оркестра Баварского радио (2003–2019) и Королевского оркестра Консертгебау (2004–2015).`,
+S4a:`Хоровая традиция Капеллы`,
+S4b:`Петербургская капелла — старейшее действующее музыкальное учреждение России. Её история восходит к хору, основанному в Москве в 1479 году. При Петре I хор стал придворным и сопровождал царя, а в 1946 году на его основе было создано Хоровое училище. В 2000 году хор Капеллы получил премию Лилиан Беттанкур за хоровое пение.`,
+S4c:`Хоровому дирижированию Александра учила Татьяна Хитрова, хормейстер Капеллы и профессор кафедры хорового дирижирования консерватории.`,
+pa2:`Дирижёрская палочка на клавиатуре рояля`,
+L0:`Восемь поколений от Гайдна`,
+L1:`Кто учил Александра и кто учил его учителей? От двух его профессоров, Мариса Янсонса и Татьяны Хитровой, четыре нити уходят вглубь истории, и за обоими стоит Николай Малько. Самая длинная документально подтверждённая нить проходит через Штрауса, Листа и Бетховена до самого Гайдна.`,
+L2a:`учёба или уроки`,
+L2b:`ассистентство или наставничество`,
+L2c:`Положение на оси: год рождения`,
+La0:`Вена и Веймар`,
+La1:`Вена и Байройт`,
+La2:`Санкт-Петербург: симфоническое дирижирование`,
+La3:`Санкт-Петербург: хоровое дирижирование`,
+Lw1:`Янсонс учился в Вене у Ханса Сваровски (1969).`,
+Lw2:`Сваровски учился дирижированию у Феликса Вейнгартнера и Рихарда Штрауса, а теории — у Шёнберга и Веберна.`,
+Lw3:`Штраус был ассистентом Ганса фон Бюлова в Майнингене.`,
+Lw4:`Бюлов был одним из первых учеников Листа, Вейнгартнер — одним из последних (Веймар, 1883).`,
+Lw5:`Лист учился в Вене у Карла Черни.`,
+Lw6:`Черни брал уроки у Бетховена (1801–1803).`,
+Lw7:`Бетховен учился в Вене у Гайдна (с 1792 года).`,
+Lp1:`Профессором оперно-симфонического дирижирования Александра был Марис Янсонс.`,
+Lp2:`Янсонс учился в Ленинграде у Николая Рабиновича (с 1957 года).`,
+Lp3:`Рабинович был учеником Николая Малько и Александра Гаука (выпуск 1931 года).`,
+Lp4:`Малько, которого называют отцом русского оркестрового дирижирования, учился у Римского-Корсакова, Лядова и Глазунова, а дирижированию — у Николая Черепнина. Гаук тоже учился у Черепнина.`,
+Lp5:`Черепнин был учеником Римского-Корсакова, а Римский-Корсаков вырос в кругу Милия Балакирева.`,
+Lb1:`Янсонс учился также у Герберта фон Караяна в Зальцбурге (с 1969 года).`,
+Lb2:`Караян учился дирижированию в Вене у Франца Шалька.`,
+Lb3:`Шальк был учеником Антона Брукнера.`,
+Lb4:`Малько совершенствовался в Мюнхене у Феликса Моттля (1909), ученика Брукнера и ассистента Вагнера на первом Байройтском фестивале (1876).`,
+Lc1:`Хоровому дирижированию Александра учила Татьяна Хитрова (1940–2025), профессор кафедры хорового дирижирования консерватории и педагог петербургского Хорового училища.`,
+Lc2:`Хитрова училась у Авенира Михайлова и Виктора Федотова.`,
+Lc3:`Михайлов заведовал кафедрой хорового дирижирования (1962–1981), а с 1972 года руководил Академической капеллой, куда пригласил Хитрову хормейстером.`,
+Lc4:`Федотов, дирижёр Мариинского театра, был учеником Ильи Мусина (1963), а Мусин — учеником Малько и Гаука.`,
+Lc5:`История Капеллы начинается в 1479 году. Глинка был её капельмейстером (1837–1839), а в 1883 году директором стал Балакирев, помощником — Римский-Корсаков.`,
+Lc6:`Здесь нить обрывается: учителей Михайлова установить не удалось.`,
+mj:`Dmitriev Academy: список первых учеников`,
+mt:`Dmitriev Academy: хочу преподавать`}
+};
+const PL={mj:'Dmitriev Academy: lista pierwszych uczniów',mt:'Dmitriev Academy: chcę uczyć'};
+const els=[...document.querySelectorAll('[data-t]')];
+const alts=[...document.querySelectorAll('[data-a]')];
+for(const el of els){if(!(el.dataset.t in PL))PL[el.dataset.t]=el.textContent}
+for(const el of alts){PL[el.dataset.a]=el.alt}
+T.pl=PL;
+let cur='pl';
+const f=(n)=>n.toFixed(1);
+const LP=[['haydn',0,0,'b',1732,1809],['beet',0,0,'a',1770,1827],['czerny',0,0,'b',1791,1857],['liszt',0,0,'a',1811,1886],['bulow',0,0,'b',1830,1894],['weing',0,-1,'a',1863,1942],['strauss',0,1,'b',1864,1949],['swar',0,0,'a',1899,1975],
+['bruck',1,0,'a',1824,1896],['mottl',1,-1,'a',1856,1911],['schalk',1,1,'b',1863,1931],['karajan',1,0,'a',1908,1989],
+['bala',2,-1,'a',1837,1910],['rimsky',2,1,'b',1844,1908],['tcher',2,0,'a',1873,1945],['malko',2,1,'b',1883,1961],['gauk',2,-1,'a',1893,1963],['rabin',2,0,'b',1908,1972],['jansons',2,0,'a',1943,2019],
+['musin',3,1,'b',1903,1999],['mikh',3,-1,'a',1914,1983],['fedot',3,1,'b',1933,2001],['hitrova',3,-1,'a',1940,2025]];
+const LE=[['haydn','beet'],['beet','czerny'],['czerny','liszt'],['liszt','bulow'],['liszt','weing'],['bulow','strauss',1],['weing','swar'],['strauss','swar'],['swar','jansons'],['bruck','mottl'],['bruck','schalk'],['schalk','karajan'],['karajan','jansons'],['mottl','malko'],['bala','rimsky',1],['rimsky','tcher'],['rimsky','malko'],['tcher','malko'],['tcher','gauk'],['malko','rabin'],['gauk','rabin'],['rabin','jansons'],['malko','musin'],['gauk','musin'],['musin','fedot'],['fedot','hitrova'],['mikh','hitrova'],['jansons','ME'],['hitrova','ME']];
+const NM={pl:{haydn:'Haydn',beet:'Beethoven',czerny:'Czerny',liszt:'Liszt',bulow:'Bülow',weing:'Weingartner',strauss:'R. Strauss',swar:'Swarowsky',bruck:'Bruckner',mottl:'Mottl',schalk:'Schalk',karajan:'Karajan',bala:'Bałakiriew',rimsky:'Rimski-Korsakow',tcher:'Czerepnin',malko:'Malko',gauk:'Gauk',rabin:'Rabinowicz',jansons:'Jansons',musin:'Musin',mikh:'Michajłow',fedot:'Fiedotow',hitrova:'Hitrova'},
+en:{bala:'Balakirev',rimsky:'Rimsky-Korsakov',tcher:'Tcherepnin',rabin:'Rabinovich',mikh:'Mikhailov',fedot:'Fedotov'},
+fr:{bala:'Balakirev',rimsky:'Rimski-Korsakov',tcher:'Tcherepnine',rabin:'Rabinovitch',mikh:'Mikhaïlov',fedot:'Fedotov'},
+ru:{haydn:'Гайдн',beet:'Бетховен',czerny:'Черни',liszt:'Лист',bulow:'Бюлов',weing:'Вейнгартнер',strauss:'Р. Штраус',swar:'Сваровски',bruck:'Брукнер',mottl:'Моттль',schalk:'Шальк',karajan:'Караян',bala:'Балакирев',rimsky:'Римский-Корсаков',tcher:'Черепнин',malko:'Малько',gauk:'Гаук',rabin:'Рабинович',jansons:'Янсонс',musin:'Мусин',mikh:'Михайлов',fedot:'Федотов',hitrova:'Хитрова'}};
+const nm=(id)=>(NM[cur]&&NM[cur][id])||NM.pl[id];
+const tx=(k)=>(T[cur]&&T[cur][k])||PL[k];
+const LC=['var(--l0)','var(--l1)','var(--l2)','var(--l3)'];
+const lsvg=document.getElementById('linsvg');
+function drawLin(){
+  const W=lsvg.clientWidth,H=lsvg.clientHeight;if(!W||!H)return;
+  const m={l:22,r:cur==='ru'?200:176,t:26,b:42},iw=W-m.l-m.r,X=(y)=>m.l+(y-1722)/(1955-1722)*iw,lh=(H-m.t-m.b)/4,LY=(i)=>m.t+lh*(i+.5),off=lh*.21;
+  const pos={};for(const [id,ln,sub,side,b,d] of LP)pos[id]={x:X(b),y:LY(ln)+sub*off,ln,side,b,d};
+  pos.ME={x:W-m.r+44,y:(LY(2)+LY(3))/2,ln:2};
+  let o='';
+  for(let i=0;i<4;i++){if(i%2===0)o+=`<rect x="0" y="${f(m.t+lh*i)}" width="${W}" height="${f(lh)}" fill="var(--band)"/>`;o+=`<text x="${m.l}" y="${f(m.t+lh*i+20)}" font-size="13" fill="var(--mute)">${tx('La'+i)}</text>`}
+  for(const yr of [1750,1800,1850,1900,1950]){const x=X(yr);o+=`<line x1="${f(x)}" x2="${f(x)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--rule)" stroke-dasharray="2 4"/><text x="${f(x)}" y="${H-m.b+26}" font-size="13" fill="var(--mute)" text-anchor="middle">${yr}</text>`}
+  for(const [a,bb,dsh] of LE){const p=pos[a],q=pos[bb],dx=q.x-p.x;o+=`<path d="M${f(p.x)} ${f(p.y)} C${f(p.x+dx*.5)} ${f(p.y)} ${f(q.x-dx*.5)} ${f(q.y)} ${f(q.x)} ${f(q.y)}" fill="none" stroke="${LC[p.ln]}" stroke-width="2" stroke-opacity=".8"${dsh?' stroke-dasharray="6 5"':''}/>`}
+  for(const [id,ln,sub,side,b,d] of LP){const p=pos[id],big=id==='jansons'||id==='hitrova',r=big?8:6;
+    o+=`<circle cx="${f(p.x)}" cy="${f(p.y)}" r="${r}" fill="var(--card)" stroke="${LC[ln]}" stroke-width="${big?3:2.5}"/>`;
+    const y1=side==='a'?p.y-r-17:p.y+r+17,y2=side==='a'?p.y-r-3:p.y+r+31;
+    o+=`<text x="${f(p.x)}" y="${f(y1)}" text-anchor="middle" font-size="14" font-weight="500" fill="var(--ink)">${nm(id)}</text><text x="${f(p.x)}" y="${f(y2)}" text-anchor="middle" font-size="13" fill="var(--mute)">${b}–${d}</text>`}
+  const M=pos.ME;
+  o+=`<circle cx="${f(M.x)}" cy="${f(M.y)}" r="12" fill="var(--goldt)"/><circle cx="${f(M.x)}" cy="${f(M.y)}" r="17" fill="none" stroke="var(--goldt)" stroke-opacity=".4" stroke-width="2"/><text x="${f(M.x+26)}" y="${f(M.y-3)}" font-size="20" font-weight="600" font-family="Bodoni Moda,Playfair Display,Georgia,serif" fill="var(--ink)">${cur==='ru'?'Александр':'Aleksandr'}</text><text x="${f(M.x+26)}" y="${f(M.y+18)}" font-size="20" font-weight="600" font-family="Bodoni Moda,Playfair Display,Georgia,serif" fill="var(--ink)">${cur==='ru'?'Дмитриев':'Dmitriev'}</text>`;
+  lsvg.setAttribute('viewBox',`0 0 ${W} ${H}`);lsvg.innerHTML=o;
+  const wr=lsvg.closest('.lin-wrap');if(wr&&!wr.dataset.s&&wr.scrollWidth>wr.clientWidth){wr.scrollLeft=wr.scrollWidth;wr.dataset.s='1'}
+}
+const CH=[['Józef Haydn','Joseph Haydn','1732–1809'],['Ludwig van Beethoven','','1770–1827'],['Carl Czerny','','1791–1857'],['Franz Liszt','','1811–1886'],['Hans von Bülow','','1830–1894'],['Richard Strauss','','1864–1949'],['Hans Swarowsky','','1899–1975'],['Mariss Jansons','','1943–2019'],['Aleksandr Dmitriev','','']];
+const CHRU=['Йозеф Гайдн','Людвиг ван Бетховен','Карл Черни','Ференц Лист','Ганс фон Бюлов','Рихард Штраус','Ханс Сваровски','Марис Янсонс','Александр Дмитриев'];
+function renderChain(){const ol=document.getElementById('chain');ol.textContent='';for(const [i,[pl,ot,yr]] of CH.entries()){const li=document.createElement('li'),b=document.createElement('b');b.textContent=cur==='ru'?CHRU[i]:((cur!=='pl'&&ot)?ot:pl);li.appendChild(b);if(yr){const sp=document.createElement('span');sp.textContent=yr;li.appendChild(sp)}ol.appendChild(li)}}
+const mail=(s)=>'mailto:'+EMAIL+'?subject='+encodeURIComponent(s);
+function setLang(l){
+  if(!T[l])l='pl';
+  const d=T[l];
+  for(const el of els){const v=d[el.dataset.t]??PL[el.dataset.t];if(v!=null)el.textContent=v}
+  for(const el of alts){const v=d[el.dataset.a]??PL[el.dataset.a];if(v!=null)el.alt=v}
+  document.documentElement.lang=l;
+  const hn=document.getElementById('hname');if(hn)hn.innerHTML=l==='ru'?'Александр<br><em>Дмитриев</em>':'Aleksandr<br><em>Dmitriev</em>';
+  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',String(b.dataset.l===l));
+  document.getElementById('m-join').href=mail(d.mj||PL.mj);
+  document.getElementById('m-teach').href=mail(d.mt||PL.mt);
+  try{localStorage.setItem('ad-lang',l)}catch(e){}
+  cur=l;drawLin();renderChain();
+}
+let saved=null;try{saved=localStorage.getItem('ad-lang')}catch(e){}
+const nav=(navigator.language||'en').slice(0,2).toLowerCase();
+setLang(saved||(['pl','fr','ru'].includes(nav)?nav:'en'));
+for(const b of document.querySelectorAll('.langs button'))b.addEventListener('click',()=>setLang(b.dataset.l));
+
+if(VIDEOS.length){
+  const esc=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('vidlist').innerHTML=VIDEOS.map(v=>`<figure style="margin:0"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.t||'')}" loading="lazy" allowfullscreen></iframe><figcaption style="color:var(--mute);font-size:15px;margin-top:8px">${esc(v.t||'')}</figcaption></figure>`).join('');
+  document.getElementById('videos').hidden=false;
+}
+
+
+const linRO=new ResizeObserver(drawLin);linRO.observe(lsvg);
+}
+</script>
+</body>
+</html>
